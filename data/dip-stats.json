@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-22T18:17:17.075Z",
+ "generatedAt": "2026-11-29T19:01:52.836Z",
  "params": {
   "dipSigma": 0.6,
   "targetSigma": 1,
@@ -40,27 +40,27 @@
   },
   {
    "label": "급변동장 후반(26.4월~)",
-   "days": 140,
+   "days": 145,
    "optimistic": {
-    "cum": 1.3,
-    "winRate": 48,
-    "trades": 54,
+    "cum": -3.2,
+    "winRate": 46,
+    "trades": 56,
     "targetHits": 9,
     "ambiguous": 0,
     "mdd": 18.5,
-    "days": 140
+    "days": 145
    },
    "conservative": {
-    "cum": -28.2,
-    "winRate": 41,
-    "trades": 54,
+    "cum": -31.3,
+    "winRate": 39,
+    "trades": 56,
     "targetHits": 5,
     "ambiguous": 4,
     "mdd": 39.4,
-    "days": 140
+    "days": 145
    },
    "periodStart": "2026-04-27",
-   "periodEnd": "2026-11-20"
+   "periodEnd": "2026-11-27"
   },
   {
    "label": "2025년 전체",
@@ -111,22 +111,22 @@
    "periodEnd": "2024-12-30"
   }
  ],
- "optimisticAllPositive": true,
+ "optimisticAllPositive": false,
  "conservativeAllPositive": false,
  "crashRebound": {
   "5년 전체": {
-   "n": 147,
-   "avg": 0.64635766415344,
-   "win": 56.4625850340136,
-   "cum": 82.61098531239514,
-   "consecutivePct": 12.925170068027212
+   "n": 150,
+   "avg": 0.6252709478409059,
+   "win": 56.666666666666664,
+   "cum": 80.25356347199215,
+   "consecutivePct": 12.666666666666668
   },
   "최근 6개월(급변동)": {
-   "n": 102,
-   "avg": 0.7596572672283771,
-   "win": 53.92156862745098,
-   "cum": 59.195590652303935,
-   "consecutivePct": 15.686274509803921
+   "n": 105,
+   "avg": 0.726296255265473,
+   "win": 54.285714285714285,
+   "cum": 57.14045053213213,
+   "consecutivePct": 15.238095238095239
   },
   "그 이전(21~25년)": {
    "n": 45,
