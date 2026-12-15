@@ -1,0 +1,1905 @@
+[
+ {
+  "collectedAt": "2026-12-15T01:01:02.515Z",
+  "newsCollectedAt": "2026-12-15T01:01:01.046Z",
+  "quotes": {
+   "005930": {
+    "symbol": "005930",
+    "name": "삼성전자",
+    "price": 174400,
+    "prevClose": 175500,
+    "change": -1100,
+    "changePct": -0.63,
+    "currency": "KRW",
+    "time": "2026-12-15T01:00:52.603Z"
+   },
+   "000660": {
+    "symbol": "000660",
+    "name": "SK하이닉스",
+    "price": 1148000,
+    "prevClose": 1191000,
+    "change": -43000,
+    "changePct": -3.61,
+    "currency": "KRW",
+    "time": "2026-12-15T01:00:52.759Z"
+   }
+  },
+  "macro": {
+   "usdkrw": {
+    "symbol": "KRW=X",
+    "name": "원/달러 환율",
+    "price": 1328.83,
+    "prevClose": 1323.3199462890625,
+    "change": 5.510053710937427,
+    "changePct": 0.4163810669059337,
+    "currency": "KRW",
+    "time": "2026-12-15T01:00:49.000Z"
+   },
+   "kospi": {
+    "symbol": "^KS11",
+    "name": "코스피",
+    "price": 5014.08,
+    "prevClose": 5131.24,
+    "change": -117.16,
+    "changePct": -2.28,
+    "currency": "KRW",
+    "time": "2026-12-15T01:00:51.000Z"
+   },
+   "nasdaq": {
+    "symbol": "^IXIC",
+    "name": "나스닥",
+    "price": 23308.75,
+    "prevClose": 23587.9609375,
+    "change": -279.2109375,
+    "changePct": -1.1837010339291858,
+    "currency": "USD",
+    "time": "2026-12-14T22:15:59.000Z"
+   },
+   "sox": {
+    "symbol": "^SOX",
+    "name": "필라델피아 반도체",
+    "price": 8886.083,
+    "prevClose": 9167.83984375,
+    "change": -281.75684374999946,
+    "changePct": -3.0733176904489863,
+    "currency": "USD",
+    "time": "2026-12-14T22:15:59.000Z"
+   },
+   "nikkei": {
+    "symbol": "^N225",
+    "name": "니케이225",
+    "price": 58291.44,
+    "prevClose": 57564.609375,
+    "change": 726.8306250000023,
+    "changePct": 1.2626345125789407,
+    "currency": "JPY",
+    "time": "2026-12-15T00:45:45.000Z"
+   },
+   "shanghai": {
+    "symbol": "000001.SS",
+    "name": "상해종합",
+    "price": 3632.585,
+    "prevClose": 3652.7080078125,
+    "change": -20.123007812499964,
+    "changePct": -0.5509065539720226,
+    "currency": "CNY",
+    "time": "2026-12-14T07:00:29.000Z"
+   },
+   "vix": {
+    "symbol": "^VIX",
+    "name": "변동성지수(VIX)",
+    "price": 24.61,
+    "prevClose": 23.25,
+    "change": 1.3599999999999994,
+    "changePct": 5.849462365591395,
+    "currency": "USD",
+    "time": "2026-12-14T21:15:01.000Z"
+   },
+   "spFutures": {
+    "symbol": "ES=F",
+    "name": "S&P500 선물",
+    "price": 7078,
+    "prevClose": 7068.75,
+    "change": 9.25,
+    "changePct": 0.13085764809902742,
+    "currency": "USD",
+    "time": "2026-12-15T00:50:47.000Z"
+   },
+   "nasdaqFutures": {
+    "symbol": "NQ=F",
+    "name": "나스닥100 선물",
+    "price": 26363.5,
+    "prevClose": 26322.5,
+    "change": 41,
+    "changePct": 0.15576028112831228,
+    "currency": "USD",
+    "time": "2026-12-15T00:50:47.000Z"
+   },
+   "fearGreed": {
+    "value": 24,
+    "ratingKo": "극단적 공포",
+    "ratingRaw": "extreme fear",
+    "source": "CNN Fear & Greed Index (미국 시장 기준)"
+   },
+   "oil": {
+    "symbol": "CL=F",
+    "name": "WTI 원유",
+    "price": 77.33,
+    "prevClose": 77.19999694824219,
+    "change": 0.1300030517578108,
+    "changePct": 0.1683977420944327,
+    "currency": "USD",
+    "time": "2026-12-15T00:50:48.000Z"
+   },
+   "us10y": {
+    "symbol": "^TNX",
+    "name": "^TNX",
+    "price": 4.859,
+    "prevClose": 4.882999897003174,
+    "change": -0.023999897003173842,
+    "changePct": -0.49149902742990464,
+    "currency": "USD",
+    "time": "2026-12-14T19:59:52.000Z"
+   }
+  },
+  "news": [],
+  "signals": [
+   {
+    "ticker": "005930",
+    "name": "삼성전자",
+    "action": "관망",
+    "score": 58,
+    "confidence": "낮음",
+    "reasons": [
+     "주가가 20일선 아래 (단기 추세 약세 · 참고용·점수 미반영)",
+     "RSI 강세 다이버전스 — 가격은 이전 저점보다 낮은데 RSI는 더 높음 (하락 모멘텀 약화, 저점매수 확인 신호)",
+     "피벗 지지선 S1(173,433원) 부근 — 지지 확인되면 반등 매수 후보",
+     "추세 강도(ADX 13) 낮음(횡보 장세) — 저점매수·되돌림 신호에 더 무게",
+     "전일 저가 부근 마감 — 5년 실측상 다음날 반등이 더 많았던 자리 (단기 되돌림 +)",
+     "미 반도체지수(SOX) 급락 -3.1% — 시가 갭에 이미 반영된 정보라 '더 오를/내릴 근거'로 쓰지 않음",
+     "공시: 삼성전자 타법인주식및출자증권취득결정 (20261209) — 내용 확인 필요"
+    ],
+    "warnings": [
+     "변동성 높음 — 지금 이 종목은 하루에 평균 ±4.5%(연율 71%) 움직이고 있고, 이는 평소의 1.6배입니다. 신호가 아직 충분히 강하지 않아(점수 58) 신규 진입은 보류하고 변동성이 진정될 때까지 관망하세요.",
+     "OBV(누적거래량) 다이버전스 — 최근 가격 추세가 거래량 뒷받침 없이 약하게 진행 중일 수 있음",
+     "공포탐욕지수 24 (극단적 공포) — 투매성 변동성 구간, 손절 원칙 더 엄격히 적용",
+     "공시 주의: 삼성전자 유상증자결정(종속회사의 주요경영사항) (20261209) — 내용 확인 필요",
+     "전일(2026-12-14) 외국인+기관 순매도 3,386,624주(20일평균거래량 대비 -19.4%) — 수급 이탈 주의",
+     "쇼크 속보 — [미국 정책] 트럼프 \"中에 반도체 안 팔면 자립만 촉진…수출통제 매우 어려워\" / [미국 정책] 中 희토류 수출통제에 가격 폭등…엔비디아(NVDA.O) AI칩 생산 차질 우려. 헤드라인 장세에서는 첫 반응이 뒤집히는 일이 잦으니 신규 진입은 70% 규모, VWAP 위 안착 확인 후",
+     "손절선이 너무 가깝습니다 — 손절까지 1.6%인데 이 종목은 하루 평균 ±4.5% 움직입니다. 방향을 맞혀도 장중 흔들림만으로 손절에 걸릴 가능성이 높으니, 손절선을 더 넓히거나(그만큼 수량을 줄여서) 진입 자체를 미루세요."
+    ],
+    "targetPrice": 180100,
+    "stopPrice": 171600,
+    "suggestedBudget": null,
+    "suggestedQty": null,
+    "pnlPct": null,
+    "price": 174400,
+    "indicators": {
+     "ma5": 181540,
+     "ma20": 185820,
+     "ma60": 218403.33333333334,
+     "ma20SlopePct": -2.8239723878255414,
+     "rsi14": 39.46534506873642,
+     "macd": -7521.767672341084,
+     "macdSignal": -7997.39521624751,
+     "macdHist": 475.6275439064257,
+     "macdHistPrev": 925.3336919352587,
+     "bollingerUpper": 202773.18259206807,
+     "bollingerLower": 168866.81740793193,
+     "percentB": 0.19563237038370468,
+     "atr14": 10983.282952706448,
+     "volumeZ": -0.5139619990661233,
+     "lastVolume": 15354220,
+     "avgVolume20": 17445760.75,
+     "high52w": 374500,
+     "low52w": 102700,
+     "stochK": 25.14056224899598,
+     "stochD": 31.807228915662645,
+     "pivotPP": 176866.66666666666,
+     "pivotR1": 178933.3333333333,
+     "pivotS1": 173433.3333333333,
+     "pivotR2": 182366.66666666666,
+     "pivotS2": 171366.66666666666,
+     "adx14": 12.706007551456056,
+     "bullishDivergence": true,
+     "bearishDivergence": false,
+     "obvDivergence": true,
+     "hammerReversal": false,
+     "prevCloseLocation": -0.7454545454545455,
+     "ret5Pct": -5.39083557951483,
+     "volatilityRatio": 0.6723429854230341
+    },
+    "intraday": {
+     "available": true,
+     "sessionDate": "2026-12-15",
+     "isToday": true,
+     "todayOpen": 175000,
+     "todayHigh": 176100,
+     "todayLow": 173000,
+     "current": 174400,
+     "vwap": 174406.6060091877,
+     "distanceFromVwapPct": -0.0037877058322852114,
+     "gapPct": -0.2849002849002849,
+     "gapType": "보합",
+     "rangePositionPct": 45.16129032258064,
+     "openingRangeHigh": 175200,
+     "openingRangeLow": 173000,
+     "orbStatus": "레인지내",
+     "momentum": "중립"
+    },
+    "marketPhase": {
+     "phase": "장중",
+     "kstTime": "10:01",
+     "note": "정규 매매 시간대입니다. 오프닝레인지·VWAP 기준으로 판단하세요."
+    },
+    "entryTriggers": [
+     "VWAP(174,407원) 상향 돌파 + 거래량 증가 동반 시 1차 진입",
+     "오프닝레인지 상단(175,200원) 돌파 후 되돌림(눌림목)에서 진입",
+     "피벗 지지선(173,433원) 이탈 없이 지지 확인 시 분할 진입 / 피벗 저항(178,933원) 돌파 시 추세 진입"
+    ],
+    "invalidation": "오프닝레인지 하단(173,000원) 재이탈 또는 미 반도체지수(SOX) 선물·장중 흐름이 급격히 반전 하락 발생 시, 목표가·손절가 도달 여부와 무관하게 매매 논리 자체가 무효화된 것으로 보고 즉시 재검토·정리하세요.",
+    "scaledEntry": [],
+    "scaledExit": [],
+    "watchOrderNote": null,
+    "relativeStrengthNote": "반도체 2종목 중 등락률 1위(-0.63%) — 오늘 가장 강한 종목, 단타 우선순위 상위",
+    "estimatedRoundTripCostWon": null,
+    "entryBlocked": false,
+    "breakEvenPrice": null,
+    "priceLimits": {
+     "available": true,
+     "basePrice": 175500,
+     "upperLimit": 228000,
+     "lowerLimit": 122900,
+     "viUpper": 193000,
+     "viLower": 158000,
+     "note": "여기서 10.7% 더 오르면 193,000원에서, 9.4% 더 빠지면 158,000원에서 거래가 약 2분간 멈춥니다(VI). 오늘 체결 가능한 범위는 122,900원 ~ 228,000원입니다.",
+     "beyondVi": null
+    },
+    "backtest": {
+     "periodStart": "2021-07-16",
+     "periodEnd": "2026-12-11",
+     "sampleSignals": 98,
+     "winRate5d": 65.3,
+     "avgReturn5d": 1.54,
+     "winRate10d": 56.1,
+     "avgReturn10d": 2.29
+    },
+    "buyStrength": 4,
+    "sellStrength": null,
+    "actionSummary": "매수 대기 강도 4/10 — 174,400원 부근, 트리거 확인 필요",
+    "verdict": "⚪ 지금은 매수하지 마세요 (변동성이 진정될 때까지) — 변동성 높음 — 지금 이 종목은 하루에 평균 ±4.5%(연율 71%) 움직이고 있고, 이는 평소의 1.6배입니다. 신호가 아직 충분히 강하지 않아(점수 58) 신규 진입은 보류하고 변동성이 진정될 때까지 관망하세요.",
+    "macroScore": -17,
+    "disclosures": [
+     {
+      "title": "삼성전자 타법인주식및출자증권취득결정",
+      "date": "20261209",
+      "reporterName": "삼성전자",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90",
+      "sentiment": "중립"
+     },
+     {
+      "title": "삼성전자 유상증자결정(종속회사의 주요경영사항)",
+      "date": "20261209",
+      "reporterName": "삼성전자",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90",
+      "sentiment": "부정"
+     },
+     {
+      "title": "삼성전자 타법인 주식 및 출자증권 취득결정(종속회사의 주요경영사항)",
+      "date": "20261209",
+      "reporterName": "삼성전자",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90",
+      "sentiment": "중립"
+     },
+     {
+      "title": "삼성전자 조회공시 요구(풍문 또는 보도)에 대한 답변(미확정)",
+      "date": "20261207",
+      "reporterName": "삼성전자",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90",
+      "sentiment": "중립"
+     },
+     {
+      "title": "삼성전자 조회공시 요구(풍문 또는 보도)",
+      "date": "20261207",
+      "reporterName": "삼성전자",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90",
+      "sentiment": "중립"
+     },
+     {
+      "title": "삼성전자 기타 경영사항(자율공시)",
+      "date": "20261127",
+      "reporterName": "삼성전자",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90",
+      "sentiment": "중립"
+     },
+     {
+      "title": "삼성전자 기타 경영사항(자율공시)",
+      "date": "20261127",
+      "reporterName": "삼성전자",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90",
+      "sentiment": "중립"
+     },
+     {
+      "title": "삼성전자 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(하락)",
+      "date": "20261125",
+      "reporterName": "삼성전자",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90",
+      "sentiment": "중립"
+     },
+     {
+      "title": "삼성전자 기업설명회(IR) 개최(안내공시)",
+      "date": "20261113",
+      "reporterName": "삼성전자",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90",
+      "sentiment": "중립"
+     },
+     {
+      "title": "삼성전자 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(하락)",
+      "date": "20261106",
+      "reporterName": "삼성전자",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90",
+      "sentiment": "중립"
+     },
+     {
+      "title": "삼성전자 기타 경영사항(자율공시)",
+      "date": "20261029",
+      "reporterName": "삼성전자",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90",
+      "sentiment": "중립"
+     },
+     {
+      "title": "삼성전자 기타 경영사항(자율공시)",
+      "date": "20261029",
+      "reporterName": "삼성전자",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90",
+      "sentiment": "중립"
+     },
+     {
+      "title": "삼성전자 자기주식 처분 결정",
+      "date": "20261029",
+      "reporterName": "삼성전자",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90",
+      "sentiment": "중립"
+     },
+     {
+      "title": "삼성전자 장래사업ㆍ경영 계획(공정공시)",
+      "date": "20261029",
+      "reporterName": "삼성전자",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90",
+      "sentiment": "중립"
+     },
+     {
+      "title": "삼성전자 (정정)연결재무제표기준영업(잠정)실적(공정공시)",
+      "date": "20261029",
+      "reporterName": "삼성전자",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90",
+      "sentiment": "중립"
+     }
+    ],
+    "investorFlow": [
+     {
+      "date": "2026-12-01",
+      "foreignNet": 3068233,
+      "institutionNet": -206008
+     },
+     {
+      "date": "2026-12-02",
+      "foreignNet": 1255230,
+      "institutionNet": 73179
+     },
+     {
+      "date": "2026-12-03",
+      "foreignNet": 1468553,
+      "institutionNet": 1366556
+     },
+     {
+      "date": "2026-12-04",
+      "foreignNet": -1445033,
+      "institutionNet": 1871819
+     },
+     {
+      "date": "2026-12-07",
+      "foreignNet": -709841,
+      "institutionNet": -219065
+     },
+     {
+      "date": "2026-12-08",
+      "foreignNet": -1102295,
+      "institutionNet": -56744
+     },
+     {
+      "date": "2026-12-09",
+      "foreignNet": -687747,
+      "institutionNet": -1732537
+     },
+     {
+      "date": "2026-12-10",
+      "foreignNet": 256881,
+      "institutionNet": 31607
+     },
+     {
+      "date": "2026-12-11",
+      "foreignNet": -5066851,
+      "institutionNet": -1142104
+     },
+     {
+      "date": "2026-12-14",
+      "foreignNet": -5389092,
+      "institutionNet": 2002468
+     }
+    ],
+    "volForecast": {
+     "available": true,
+     "sigmaDailyPct": 4.47291990506113,
+     "annualizedPct": 71.00540221861434,
+     "range90": {
+      "lowPct": -7.196592679644089,
+      "highPct": 8.69361215674647
+     },
+     "range98": {
+      "lowPct": -11.309080553125053,
+      "highPct": 13.114459800558247
+     },
+     "zQuantiles": {
+      "q05": -1.6089250047829182,
+      "q25": -0.513631237204156,
+      "q75": 0.667671819053584,
+      "q95": 1.9436100670860674
+     },
+     "regime": "높음",
+     "regimePercentile": 71.2215320910973,
+     "regimeRatio": 1.611674716732542,
+     "skew": "상방",
+     "drivers": [
+      "변동성이 평소의 1.6배로 확대된 상태"
+     ]
+    },
+    "forecastPath": null,
+    "upRate": {
+     "regime": "보통/붕괴/단기급락",
+     "upRatePct": 47.6,
+     "sampleN": 250,
+     "overallPct": 48.8,
+     "distinguishable": false,
+     "headline": "지금은 \"보통/붕괴/단기급락\" 국면입니다. 과거 같은 국면 250일 중 47.6%가 상승 마감했지만, 전체 평균 48.8%와 통계적으로 구분되지 않습니다 — 즉 오늘의 방향은 사실상 동전던지기입니다. 방향에 베팅하지 말고 \"얼마에 사고, 얼마나 사고, 어디서 자를지\"로 판단하세요."
+    },
+    "suggestedEntryPrice": null,
+    "entryPriceBasis": null,
+    "issueImpacts": [],
+    "riskOverlay": {
+     "eventRisk": false,
+     "shockRisk": true,
+     "sizeMultiplier": 0.7,
+     "notes": [
+      "쇼크 속보 — [미국 정책] 트럼프 \"中에 반도체 안 팔면 자립만 촉진…수출통제 매우 어려워\" / [미국 정책] 中 희토류 수출통제에 가격 폭등…엔비디아(NVDA.O) AI칩 생산 차질 우려. 헤드라인 장세에서는 첫 반응이 뒤집히는 일이 잦으니 신규 진입은 70% 규모, VWAP 위 안착 확인 후"
+     ]
+    }
+   },
+   {
+    "ticker": "000660",
+    "name": "SK하이닉스",
+    "action": "관망",
+    "score": 59,
+    "confidence": "낮음",
+    "reasons": [
+     "갭하락(-0.76%) 출발 — 5년 실측상 갭하락은 장중·익일 되돌림이 더 많았던 자리(손절선은 지킬 것)",
+     "주가가 20일선 아래 (단기 추세 약세 · 참고용·점수 미반영)",
+     "RSI 47 — 과열 아닌 건전한 모멘텀",
+     "RSI 강세 다이버전스 — 가격은 이전 저점보다 낮은데 RSI는 더 높음 (하락 모멘텀 약화, 저점매수 확인 신호)",
+     "추세 강도(ADX 15) 낮음(횡보 장세) — 저점매수·되돌림 신호에 더 무게",
+     "전일 저가 부근 마감 — 5년 실측상 다음날 반등이 더 많았던 자리 (단기 되돌림 +)",
+     "미 반도체지수(SOX) 급락 -3.1% — 시가 갭에 이미 반영된 정보라 '더 오를/내릴 근거'로 쓰지 않음",
+     "공시: SK하이닉스 자기주식 처분 결정 (20261210) — 내용 확인 필요",
+     "공시: SK하이닉스 조회공시 요구(풍문 또는 보도)에 대한 답변(부인) (20261208) — 내용 확인 필요"
+    ],
+    "warnings": [
+     "변동성 높음 — 지금 이 종목은 하루에 평균 ±5.6%(연율 89%) 움직이고 있고, 이는 평소의 1.4배입니다. 신호가 아직 충분히 강하지 않아(점수 59) 신규 진입은 보류하고 변동성이 진정될 때까지 관망하세요.",
+     "VWAP(1,161,360원) 아래 -1.15% — 당일 매도세 우위",
+     "오프닝레인지 하단(1,157,000원) 이탈 — 하락 전환 시그널",
+     "공포탐욕지수 24 (극단적 공포) — 투매성 변동성 구간, 손절 원칙 더 엄격히 적용",
+     "전일(2026-12-14) 외국인+기관 순매도 189,247주(20일평균거래량 대비 -5.0%) — 수급 이탈 주의",
+     "쇼크 속보 — [미국 정책] 트럼프 \"中에 반도체 안 팔면 자립만 촉진…수출통제 매우 어려워\" / [미국 정책] 中 희토류 수출통제에 가격 폭등…엔비디아(NVDA.O) AI칩 생산 차질 우려. 헤드라인 장세에서는 첫 반응이 뒤집히는 일이 잦으니 신규 진입은 70% 규모, VWAP 위 안착 확인 후",
+     "손절선이 너무 가깝습니다 — 손절까지 2.8%인데 이 종목은 하루 평균 ±5.6% 움직입니다. 방향을 맞혀도 장중 흔들림만으로 손절에 걸릴 가능성이 높으니, 손절선을 더 넓히거나(그만큼 수량을 줄여서) 진입 자체를 미루세요."
+    ],
+    "targetPrice": 1213000,
+    "stopPrice": 1116000,
+    "suggestedBudget": null,
+    "suggestedQty": null,
+    "pnlPct": null,
+    "price": 1148000,
+    "indicators": {
+     "ma5": 1224600,
+     "ma20": 1185450,
+     "ma60": 1383650,
+     "ma20SlopePct": 0.1859285865201775,
+     "rsi14": 46.71306143973253,
+     "macd": -17271.716534579173,
+     "macdSignal": -27751.942006837908,
+     "macdHist": 10480.225472258735,
+     "macdHistPrev": 14451.443395748447,
+     "bollingerUpper": 1351833.2623793632,
+     "bollingerLower": 1019066.7376206368,
+     "percentB": 0.5166783603129073,
+     "atr14": 93233.98190984572,
+     "volumeZ": -1.1184982473977494,
+     "lastVolume": 2566726,
+     "avgVolume20": 3782258.65,
+     "high52w": 2987000,
+     "low52w": 525000,
+     "stochK": 45.47677261613692,
+     "stochD": 50.39391469709318,
+     "pivotPP": 1199666.6666666667,
+     "pivotR1": 1214333.3333333335,
+     "pivotS1": 1176333.3333333335,
+     "pivotR2": 1237666.6666666667,
+     "pivotS2": 1161666.6666666667,
+     "adx14": 15.251807662797816,
+     "bullishDivergence": true,
+     "bearishDivergence": false,
+     "obvDivergence": false,
+     "hammerReversal": false,
+     "prevCloseLocation": -0.6842105263157895,
+     "ret5Pct": -3.4846029173419724,
+     "volatilityRatio": 0.6820750977980544
+    },
+    "intraday": {
+     "available": true,
+     "sessionDate": "2026-12-15",
+     "isToday": true,
+     "todayOpen": 1182000,
+     "todayHigh": 1182000,
+     "todayLow": 1146000,
+     "current": 1148000,
+     "vwap": 1161360.0079788198,
+     "distanceFromVwapPct": -1.1503761010395863,
+     "gapPct": -0.7556675062972292,
+     "gapType": "갭하락",
+     "rangePositionPct": 5.555555555555555,
+     "openingRangeHigh": 1182000,
+     "openingRangeLow": 1157000,
+     "orbStatus": "하단이탈",
+     "momentum": "중립"
+    },
+    "marketPhase": {
+     "phase": "장중",
+     "kstTime": "10:01",
+     "note": "정규 매매 시간대입니다. 오프닝레인지·VWAP 기준으로 판단하세요."
+    },
+    "entryTriggers": [
+     "VWAP(1,161,360원) 상향 돌파 + 거래량 증가 동반 시 1차 진입",
+     "오프닝레인지 상단(1,182,000원) 돌파 후 되돌림(눌림목)에서 진입",
+     "피벗 지지선(1,176,333원) 이탈 없이 지지 확인 시 분할 진입 / 피벗 저항(1,214,333원) 돌파 시 추세 진입",
+     "당일 저가(1,146,000원) 지지 확인(이탈 없이 반등) 시 반발매수 진입"
+    ],
+    "invalidation": "오프닝레인지 하단(1,157,000원) 재이탈 또는 미 반도체지수(SOX) 선물·장중 흐름이 급격히 반전 하락 발생 시, 목표가·손절가 도달 여부와 무관하게 매매 논리 자체가 무효화된 것으로 보고 즉시 재검토·정리하세요.",
+    "scaledEntry": [],
+    "scaledExit": [],
+    "watchOrderNote": null,
+    "relativeStrengthNote": "반도체 2종목 중 등락률 최하위(-3.61%) — 상대적으로 약세, 진입 시 더 보수적으로 접근",
+    "estimatedRoundTripCostWon": null,
+    "entryBlocked": false,
+    "breakEvenPrice": null,
+    "priceLimits": {
+     "available": true,
+     "basePrice": 1191000,
+     "upperLimit": 1548000,
+     "lowerLimit": 834000,
+     "viUpper": 1310000,
+     "viLower": 1072000,
+     "note": "여기서 14.1% 더 오르면 1,310,000원에서, 6.6% 더 빠지면 1,072,000원에서 거래가 약 2분간 멈춥니다(VI). 오늘 체결 가능한 범위는 834,000원 ~ 1,548,000원입니다.",
+     "beyondVi": null
+    },
+    "backtest": {
+     "periodStart": "2021-07-16",
+     "periodEnd": "2026-12-11",
+     "sampleSignals": 82,
+     "winRate5d": 53.7,
+     "avgReturn5d": 1.28,
+     "winRate10d": 59.8,
+     "avgReturn10d": 3.97
+    },
+    "buyStrength": 4,
+    "sellStrength": null,
+    "actionSummary": "매수 대기 강도 4/10 — 1,148,000원 부근, 트리거 확인 필요",
+    "verdict": "⚪ 지금은 매수하지 마세요 (변동성이 진정될 때까지) — 변동성 높음 — 지금 이 종목은 하루에 평균 ±5.6%(연율 89%) 움직이고 있고, 이는 평소의 1.4배입니다. 신호가 아직 충분히 강하지 않아(점수 59) 신규 진입은 보류하고 변동성이 진정될 때까지 관망하세요.",
+    "macroScore": -17,
+    "disclosures": [
+     {
+      "title": "SK하이닉스 자기주식 처분 결정",
+      "date": "20261210",
+      "reporterName": "SK하이닉스",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4",
+      "sentiment": "중립"
+     },
+     {
+      "title": "SK하이닉스 조회공시 요구(풍문 또는 보도)에 대한 답변(부인)",
+      "date": "20261208",
+      "reporterName": "SK하이닉스",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4",
+      "sentiment": "중립"
+     },
+     {
+      "title": "SK하이닉스 조회공시 요구(풍문 또는 보도)에 대한 답변(부인)",
+      "date": "20261201",
+      "reporterName": "SK하이닉스",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4",
+      "sentiment": "중립"
+     },
+     {
+      "title": "SK하이닉스 조회공시 요구(풍문 또는 보도)",
+      "date": "20261201",
+      "reporterName": "SK하이닉스",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4",
+      "sentiment": "중립"
+     },
+     {
+      "title": "SK하이닉스 풍문 또는 보도에 대한 해명(미확정)",
+      "date": "20261127",
+      "reporterName": "SK하이닉스",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4",
+      "sentiment": "중립"
+     },
+     {
+      "title": "SK하이닉스 중간(분기)배당락 기준가격 안내",
+      "date": "20261126",
+      "reporterName": "SK하이닉스",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4",
+      "sentiment": "중립"
+     },
+     {
+      "title": "SK하이닉스 기업가치 제고 계획(자율공시)",
+      "date": "20261125",
+      "reporterName": "SK하이닉스",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4",
+      "sentiment": "중립"
+     },
+     {
+      "title": "SK하이닉스 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(하락)",
+      "date": "20261125",
+      "reporterName": "SK하이닉스",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4",
+      "sentiment": "중립"
+     },
+     {
+      "title": "SK하이닉스 주식선물ㆍ주식옵션 3단계 가격제한폭 확대요건 도달(상승)",
+      "date": "20261124",
+      "reporterName": "SK하이닉스",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4",
+      "sentiment": "중립"
+     },
+     {
+      "title": "SK하이닉스 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+      "date": "20261124",
+      "reporterName": "SK하이닉스",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4",
+      "sentiment": "중립"
+     },
+     {
+      "title": "SK하이닉스 (정정)타법인주식및출자증권취득결정",
+      "date": "20261120",
+      "reporterName": "SK하이닉스",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4",
+      "sentiment": "중립"
+     },
+     {
+      "title": "SK하이닉스 변경상장(주식소각)",
+      "date": "20261112",
+      "reporterName": "SK하이닉스",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4",
+      "sentiment": "중립"
+     },
+     {
+      "title": "SK하이닉스 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+      "date": "20261110",
+      "reporterName": "SK하이닉스",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4",
+      "sentiment": "중립"
+     },
+     {
+      "title": "SK하이닉스 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(하락)",
+      "date": "20261106",
+      "reporterName": "SK하이닉스",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4",
+      "sentiment": "중립"
+     },
+     {
+      "title": "SK하이닉스 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(하락)",
+      "date": "20261105",
+      "reporterName": "SK하이닉스",
+      "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4",
+      "sentiment": "중립"
+     }
+    ],
+    "investorFlow": [
+     {
+      "date": "2026-12-01",
+      "foreignNet": 115734,
+      "institutionNet": -459637
+     },
+     {
+      "date": "2026-12-02",
+      "foreignNet": 282398,
+      "institutionNet": -540347
+     },
+     {
+      "date": "2026-12-03",
+      "foreignNet": -57738,
+      "institutionNet": -48285
+     },
+     {
+      "date": "2026-12-04",
+      "foreignNet": -620930,
+      "institutionNet": 57172
+     },
+     {
+      "date": "2026-12-07",
+      "foreignNet": -280069,
+      "institutionNet": -379567
+     },
+     {
+      "date": "2026-12-08",
+      "foreignNet": -417747,
+      "institutionNet": -76265
+     },
+     {
+      "date": "2026-12-09",
+      "foreignNet": -527278,
+      "institutionNet": -234521
+     },
+     {
+      "date": "2026-12-10",
+      "foreignNet": -410549,
+      "institutionNet": 84115
+     },
+     {
+      "date": "2026-12-11",
+      "foreignNet": -803531,
+      "institutionNet": -201753
+     },
+     {
+      "date": "2026-12-14",
+      "foreignNet": 89985,
+      "institutionNet": -279232
+     }
+    ],
+    "volForecast": {
+     "available": true,
+     "sigmaDailyPct": 5.615615792829308,
+     "annualizedPct": 89.14513707787897,
+     "range90": {
+      "lowPct": -8.954223963083415,
+      "highPct": 10.67709048688435
+     },
+     "range98": {
+      "lowPct": -13.93152450541577,
+      "highPct": 14.971317229947452
+     },
+     "zQuantiles": {
+      "q05": -1.5945221848184918,
+      "q25": -0.4884283322726104,
+      "q75": 0.7276880962277436,
+      "q95": 1.9013214010328376
+     },
+     "regime": "높음",
+     "regimePercentile": 72.87784679089026,
+     "regimeRatio": 1.3589145173067088,
+     "skew": "상방",
+     "drivers": [
+      "변동성이 평소의 1.4배로 확대된 상태"
+     ]
+    },
+    "forecastPath": null,
+    "upRate": {
+     "regime": "보통/붕괴/횡보",
+     "upRatePct": 43.4,
+     "sampleN": 226,
+     "overallPct": 48.8,
+     "distinguishable": false,
+     "headline": "지금은 \"보통/붕괴/횡보\" 국면입니다. 과거 같은 국면 226일 중 43.4%가 상승 마감했지만, 전체 평균 48.8%와 통계적으로 구분되지 않습니다 — 즉 오늘의 방향은 사실상 동전던지기입니다. 방향에 베팅하지 말고 \"얼마에 사고, 얼마나 사고, 어디서 자를지\"로 판단하세요."
+    },
+    "suggestedEntryPrice": null,
+    "entryPriceBasis": null,
+    "issueImpacts": [],
+    "riskOverlay": {
+     "eventRisk": false,
+     "shockRisk": true,
+     "sizeMultiplier": 0.7,
+     "notes": [
+      "쇼크 속보 — [미국 정책] 트럼프 \"中에 반도체 안 팔면 자립만 촉진…수출통제 매우 어려워\" / [미국 정책] 中 희토류 수출통제에 가격 폭등…엔비디아(NVDA.O) AI칩 생산 차질 우려. 헤드라인 장세에서는 첫 반응이 뒤집히는 일이 잦으니 신규 진입은 70% 규모, VWAP 위 안착 확인 후"
+     ]
+    }
+   }
+  ],
+  "aiSummary": "🔴 삼성전자 | 매수강도 1/10 — 관망 유지. VWAP(176,843원) 상향 돌파 + 거래량 증가 시 175,200원 근처에서 소량 진입 검토, 손절 172,500원(원).\n\n🟡 SK하이닉스 | 매수강도 2/10 — 관망 유지. VWAP(1,204,640원) 돌파 후 되돌림 구간에서 진입 기회 대기, 손절 1,168,000원(원).\n\n⚠️ 공포탐욕지수 24(극단적 공포) + VIX 23.5 — 시장 경계심 고조 中. 변동성 진정 대기 권장.\n\n📌 US 양자·칩 기술 수출규제 12월 15일부터 강화 예정 & 반도체머니 차환대란 우려 — 단기 약세 압력 지속 가능.",
+  "masterScore": {
+   "attractivenessPct": 59,
+   "label": "중립/관망",
+   "tone": "neutral",
+   "headline": "뚜렷한 매수·매도 신호 없이 관망 우위 — 가장 근접한 종목은 SK하이닉스(59점)",
+   "buyCount": 0,
+   "sellCount": 0,
+   "strongestTicker": "000660",
+   "strongestName": "SK하이닉스"
+  },
+  "predictions": {
+   "005930": {
+    "checkpoint": "h10",
+    "dayProb": 0.42077564456090694,
+    "swingProb": 0.5155276049395978,
+    "price": 174400
+   },
+   "000660": {
+    "checkpoint": "h10",
+    "dayProb": 0.39267204824449703,
+    "swingProb": 0.569925866675752,
+    "price": 1148000
+   }
+  },
+  "liveNews": [
+   {
+    "title": "코스피, 오늘 5000선 지킬까…AI 우려·외국인 매도세 직격탄 [투자360...",
+    "summary": "코스피가 15일 2% 가까이 하락하며 5100선이 깨진 가운데, 5000선을 지켜낼지 주목된다. 코스피가 5000선 아래로 떨어질 경우 지난달 27일 이후 12거래일 만이다. 이날 오전 9시46분 코스피 지수는 전장 대비 1.9% 내린 5033.75다",
+    "sentiment": "부정",
+    "impact": "낮음",
+    "relatedTo": "삼성전자",
+    "source": "헤럴드경제",
+    "at": "2026-12-15T00:58:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/016/0002737043",
+    "origin": "naver"
+   },
+   {
+    "title": "\"BTS 공연 찍지 말고 즐기세요\"… 삼성전자의 역발상 마케팅",
+    "summary": "제일기획이 삼성전자와 함께 방탄소년단(BTS) 월드투어에서 선보인 역발상 마케팅이 호응을 얻고 있다. 공연장에서 스마트폰을 내려놓고 눈앞의 무대에 집중하도록 유도하는 캠페인이다. 광고대행사 제일기획은 삼성전자의 공연 몰입 캠페인... ",
+    "sentiment": "중립",
+    "impact": "중간",
+    "relatedTo": "삼성전자",
+    "source": "한국경제",
+    "at": "2026-12-15T00:54:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/015/0005365786",
+    "origin": "naver"
+   },
+   {
+    "title": "삼성전자·SK하이닉스, 美 반도체주 급락에 동반↓[핫스탁]",
+    "summary": "국내 반도체 대장주인 삼성전자와 SK하이닉스가 15일 장 초반 동반 약세를 보이고 있다. 간밤 미국 증시에서 인공지능(AI) 투자 불확실성에 주요 반도체주가 일제히 하락한 영향으로 풀이된다. 한국거래소에 따르면 이날 오전 9시43분 기준... ",
+    "sentiment": "부정",
+    "impact": "높음",
+    "relatedTo": "삼성전자",
+    "source": "뉴시스",
+    "at": "2026-12-15T00:54:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/003/0014383462",
+    "origin": "naver"
+   },
+   {
+    "title": "KODEX 주주환원고배당주, 삼성전자 신규 편입…비중 7.4%",
+    "summary": "삼성자산운용은 이달 정기 종목 변경을 통해 상장지수펀드(ETF) 'KODEX 주주환원고배당주'에 삼성전자를 신규 편입했다고 15일 밝혔다. 편입 비중은 7.40%다. 삼성전자가 올해 3분기 약 30조원 규모의 현금배당을 결정한 점이 편입에 반영됐다..",
+    "sentiment": "중립",
+    "impact": "중간",
+    "relatedTo": "삼성전자",
+    "source": "전자신문",
+    "at": "2026-12-15T00:53:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/030/0003496957",
+    "origin": "naver"
+   },
+   {
+    "title": "“‘20만전자’ 다시 갈 줄 알았는데”…삼전닉스 개미들이 주목해야...",
+    "summary": "인공지능(AI) 산업의 성장세에도 삼성전자와 SK하이닉스의 실적 증가 속도가 내년 상반기 둔화하면서 주가 변동성이 커질 수 있다는 전문가 전망이 나왔다. 증권가에서도 두 기업의 영업이익 증가 폭이 올해보다 줄어들 것으로 예상하고 있다. AI... ",
+    "sentiment": "중립",
+    "impact": "낮음",
+    "relatedTo": "삼성전자",
+    "source": "헤럴드경제",
+    "at": "2026-12-15T00:52:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/016/0002737035",
+    "origin": "naver"
+   },
+   {
+    "title": "호실적 오라클, AI 우려 재확인…코스피 1%대 하락 출발 [시황]",
+    "summary": "국내증시가 15일 미국발 인공지능(AI) 관련 우려로 하락 출발했다. 한국거래소에 따르면, 이날 오전 9시 32분 코스피지수는 전 거래일 대비 53.95포인트(1.05%) 내린 5077.29를 나타내고 있다. 지수는 전장 대비 전장 대비 26.12포인",
+    "sentiment": "중립",
+    "impact": "낮음",
+    "relatedTo": "삼성전자",
+    "source": "데일리안",
+    "at": "2026-12-15T00:49:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/119/0003166452",
+    "origin": "naver"
+   },
+   {
+    "title": "코스피 '5100선' 하회⋯美 긴축·AI 투자 불안 장 초반 1% 하락",
+    "summary": "코스피가 장 초반 1%대 하락하며 5100선을 밑돌고 있다. 미국의 추가 긴축 가능성과 인공지능(AI) 산업의 자금조달 불확실성에 뉴욕증시가 하락하면서 국내 투자심리도 위축됐다. 외국인의 매도세가 이어지는 가운데 반도체 대형주도... ",
+    "sentiment": "부정",
+    "impact": "낮음",
+    "relatedTo": "삼성전자",
+    "source": "아이뉴스24",
+    "at": "2026-12-15T00:47:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/031/0001083988",
+    "origin": "naver"
+   },
+   {
+    "title": "코스피, 美 기술주 급락 여파에 5100선 붕괴…장 초반 1.6%↓",
+    "summary": "코스피가 15일 미국 기술주 급락 여파에 하락 출발했다. 인공지능(AI) 투자 불확실성과 외국인 수급 부담이 지속되는 가운데 오라클의 호실적이 국내 증시 하방 압력을 완화할 수 있을지 주목된다. 한국거래소에 따르면 이날 코스피는 전... ",
+    "sentiment": "부정",
+    "impact": "낮음",
+    "relatedTo": "삼성전자",
+    "source": "뉴시스",
+    "at": "2026-12-15T00:45:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/003/0014383392",
+    "origin": "naver"
+   },
+   {
+    "title": "코스피 5000선도 간당…SK하닉 자사주 매입 종료 촉각 [마켓시그널]",
+    "summary": "인공지능(AI) 투자와 고금리 장기화를 둘러싼 우려에 미국 기술주가 하락하자 국내 증시도 약세를 보이고 있다. 전문가들은 오라클 호실적에 따른 AI 투자심리 개선과 SK하이닉스의 자사주 매입 종료 등이 변수로 작용할 것으로... ",
+    "sentiment": "긍정",
+    "impact": "낮음",
+    "relatedTo": "삼성전자",
+    "source": "서울경제",
+    "at": "2026-12-15T00:44:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/011/0004692865",
+    "origin": "naver"
+   },
+   {
+    "title": "삼성전자, AI TV 스포츠 모드 8개 종목으로 확대…CES서 공개",
+    "summary": "삼성전자가 2027년형 인공지능(AI) TV에 적용하는 스포츠 특화 기능을 대폭 확대한다. 기존 축구에 한정됐던 AI 기능을 야구와 농구, 골프 등으로 넓히고 종목별 특성에 맞춰 화질과 음질을 최적화하는 등 대화면 프리미엄 TV의 시청 경험을... ",
+    "sentiment": "중립",
+    "impact": "높음",
+    "relatedTo": "삼성전자",
+    "source": "데일리안",
+    "at": "2026-12-15T00:43:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/119/0003166445",
+    "origin": "naver"
+   },
+   {
+    "title": "미 증시 여파 코스피 하락 출발...장 초반 약세 흐름",
+    "summary": "어제 1%대 반등에 성공했던 코스피가 오늘은 하락 출발했습니다. 인공지능 투자와 금리 인상 등을 둘러싼 우려가 지속하면서 밤사이 뉴욕증시 3대 지수가 일제히 떨어진 영향으로 보이는데요. 취재기자 연결해 알아보겠습니다. 황혜경 기자! 지금... ",
+    "sentiment": "부정",
+    "impact": "낮음",
+    "relatedTo": "삼성전자",
+    "source": "YTN",
+    "at": "2026-12-15T00:43:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/052/0002446879",
+    "origin": "naver"
+   },
+   {
+    "title": "제주삼다수, 국제 물관리 표준 최고등급 '플래티넘' 인증 획득",
+    "summary": "제주삼다수가 국제 수자원 관리 동맹(AWS, Alliance for Water Stewardship)의 국제 물관리 표준 최고등급인 '플래티넘' 인증을 받았다고 15일 밝혔다. 제주삼다수를 생산·유통하는 제주특별자치도개발공사에 따르면 AWS 인증을 받",
+    "sentiment": "긍정",
+    "impact": "낮음",
+    "relatedTo": "삼성전자",
+    "source": "머니투데이",
+    "at": "2026-12-15T00:43:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/008/0005455362",
+    "origin": "naver"
+   },
+   {
+    "title": "삼성·SK·LG, 국내기업에 클로드 판매한다…‘공식 리셀러’ 자격 확...",
+    "summary": "삼성·LG·SK 등 국내 대기업 정보기술(IT) 계열사들이 앤트로픽의 인공지능(AI) 서비스 ‘클로드’ 확산을 위한 파트너로 합류했다. 앤트로픽은 ‘클로드 파트너 네트워크’ 리셀러 프로그램을 한국과 일본에서 선보인다고 15일 밝혔다. 국내에선... ",
+    "sentiment": "중립",
+    "impact": "낮음",
+    "relatedTo": "삼성전자",
+    "source": "헤럴드경제",
+    "at": "2026-12-15T00:43:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/016/0002737024",
+    "origin": "naver"
+   },
+   {
+    "title": "코스피 5100선 붕괴…외국인 매도 속 양자암호·바이오주 강세 [이 시...",
+    "summary": "■ 머니쇼 '이 시각 시황' - 김유민 이 시각 시황입니다. 코스피 야간 선물이 한때 2%까지 상승을 하다가 미국의 전각 무약 흐름을 따라가면서 0.9% 하락으로 마감했죠. 현재 개장 후 지수 상황부터 확인해 보겠습니다. 우선 코스닥이 비교적 잘...",
+    "sentiment": "긍정",
+    "impact": "낮음",
+    "relatedTo": "삼성전자",
+    "source": "SBS Biz",
+    "at": "2026-12-15T00:39:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/374/0000549381",
+    "origin": "naver"
+   },
+   {
+    "title": "\"정부가 AI 무료로 풀었다\"…주가 14% 급등한 '이 종목'",
+    "summary": "노타가 15일 장 초반 상승세다. 정부 주도의 무료 인공지능(AI) 서비스 '모두의 AI' 출시로 국산 AI 에이전트 시장 확대 기대가 커진 가운데 모델 경량화·최적화 기술을 보유한 노타의 수주 증가 가능성이 부각된 영향이다. 이날 오전 9시22분..",
+    "sentiment": "긍정",
+    "impact": "낮음",
+    "relatedTo": "삼성전자",
+    "source": "한국경제",
+    "at": "2026-12-15T00:34:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/015/0005365771",
+    "origin": "naver"
+   },
+   {
+    "title": "네이버, AI 보안기업 티오리와 협력…솔루션 ‘진트’ 도입",
+    "summary": "2018년 네이버 D2SF 시드 투자 이후 다수의 보안 컨설팅 등 기술 교류 지속 네이버가 인공지능(AI) 기반 사이버 보안 기업 티오리(Theori)와 손잡고 차세대 AI 보안 기술 개발에 나선다. AI를 활용해 서비스의 보안 취약점을 스스로 찾아내",
+    "sentiment": "중립",
+    "impact": "낮음",
+    "relatedTo": "삼성전자",
+    "source": "조선비즈",
+    "at": "2026-12-15T00:34:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/366/0001211666",
+    "origin": "naver"
+   },
+   {
+    "title": "코스피, 1.1% 하락 출발…5100선 하회",
+    "summary": "코스피가 15일 장 초반 1% 넘게 하락하며 5100선을 밑돌았다. 간밤 뉴욕증시가 반도체주를 중심으로 밀린 가운데 SK하이닉스는 1%대 하락했고, 개장 초 약세였던 삼성전자는 소폭 상승으로 돌아섰다. 한국거래소에 따르면 이날 9시 30분... ",
+    "sentiment": "부정",
+    "impact": "낮음",
+    "relatedTo": "삼성전자",
+    "source": "전자신문",
+    "at": "2026-12-15T00:34:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/030/0003496939",
+    "origin": "naver"
+   },
+   {
+    "title": "[특징주] 노타, AI 최적화 수요 확대 기대에 11%대 급등",
+    "summary": "인공지능(AI) 경량화·최적화 솔루션 기업 노타의 주가가 장 초반 급등하고 있다. 내년 국내 기업들의 AI 전환(AX)이 본격화하면서 노타의 신규 수주 기회가 확대될 것이라는 증권가 분석이 투자심리를 자극한 것으로 풀이된다. 15일 오전 9시 33분.",
+    "sentiment": "긍정",
+    "impact": "낮음",
+    "relatedTo": "삼성전자",
+    "source": "조선비즈",
+    "at": "2026-12-15T00:34:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/366/0001211667",
+    "origin": "naver"
+   },
+   {
+    "title": "삼성E&A, 2.6조 삼성전자 평택 반도체 P5 마감공사 계약 [공시pick]",
+    "summary": "삼성E&amp;A가 삼성전자와 2조5719억원 규모의 평택 반도체 5공장(P5) 1단계 마감공사 변경계약을 체결했다고 15일 공시했다. 지난해 연간 매출액의 30%에 육박하는 규모다. 이번 계약은 경기도 평택에 건설 중인 삼성전자 P5의 복합동과 그린",
+    "sentiment": "중립",
+    "impact": "중간",
+    "relatedTo": "삼성전자",
+    "source": "조세일보",
+    "at": "2026-12-15T00:32:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/123/0002396165",
+    "origin": "naver"
+   },
+   {
+    "title": "대통령이 직접 나선 '코스피 세일즈' 싼데 왜 안 오르나? 전문가가 짚...",
+    "summary": "YTN 라디오(FM 94.5) [YTN 해! 봅시다] □ 방송일시 : 2026년 12월 15일 (화) □ 진행 : 김우성 PD □ 출연 : 김태성 아이에셋 본부장 * 아래 텍스트는 실제 방송 내용과 차이가 있을 수 있으니 보다 정확한 내용은 방송으로 ",
+    "sentiment": "중립",
+    "impact": "낮음",
+    "relatedTo": "삼성전자",
+    "source": "YTN",
+    "at": "2026-12-15T00:32:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/052/0002446858",
+    "origin": "naver"
+   },
+   {
+    "title": "코스피, 오늘 5000선 지킬까…AI 우려·외국인 매도세 직격탄 [투자360...",
+    "summary": "코스피가 15일 2% 가까이 하락하며 5100선이 깨진 가운데, 5000선을 지켜낼지 주목된다. 코스피가 5000선 아래로 떨어질 경우 지난달 27일 이후 12거래일 만이다. 이날 오전 9시46분 코스피 지수는 전장 대비 1.9% 내린 5033.75다",
+    "sentiment": "부정",
+    "impact": "낮음",
+    "relatedTo": "SK하이닉스",
+    "source": "헤럴드경제",
+    "at": "2026-12-15T00:58:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/016/0002737043",
+    "origin": "naver"
+   },
+   {
+    "title": "삼성전자·SK하이닉스, 美 반도체주 급락에 동반↓[핫스탁]",
+    "summary": "국내 반도체 대장주인 삼성전자와 SK하이닉스가 15일 장 초반 동반 약세를 보이고 있다. 간밤 미국 증시에서 인공지능(AI) 투자 불확실성에 주요 반도체주가 일제히 하락한 영향으로 풀이된다. 한국거래소에 따르면 이날 오전 9시43분 기준... ",
+    "sentiment": "부정",
+    "impact": "높음",
+    "relatedTo": "SK하이닉스",
+    "source": "뉴시스",
+    "at": "2026-12-15T00:54:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/003/0014383462",
+    "origin": "naver"
+   },
+   {
+    "title": "“‘20만전자’ 다시 갈 줄 알았는데”…삼전닉스 개미들이 주목해야...",
+    "summary": "인공지능(AI) 산업의 성장세에도 삼성전자와 SK하이닉스의 실적 증가 속도가 내년 상반기 둔화하면서 주가 변동성이 커질 수 있다는 전문가 전망이 나왔다. 증권가에서도 두 기업의 영업이익 증가 폭이 올해보다 줄어들 것으로 예상하고 있다. AI... ",
+    "sentiment": "중립",
+    "impact": "낮음",
+    "relatedTo": "SK하이닉스",
+    "source": "헤럴드경제",
+    "at": "2026-12-15T00:52:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/016/0002737035",
+    "origin": "naver"
+   },
+   {
+    "title": "SK하이닉스, 일본 반도체 생태계 밀착…첫 현지 공장 짓나",
+    "summary": "日 조직 격상하고 대학·기업 협력 강화 미야기현 공장 신설설에 &quot;확정된 바 없어&quot; SK하이닉스가 일본에서 반도체 소재와 장비를 공급받는 데 이어 현지 생산까지 검토하고 있다. 최근 일본 조직을 격상하고 현지 기업과 대학으로 협력 범위",
+    "sentiment": "중립",
+    "impact": "높음",
+    "relatedTo": "SK하이닉스",
+    "source": "더팩트",
+    "at": "2026-12-15T00:52:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/629/0000561696",
+    "origin": "naver"
+   },
+   {
+    "title": "한화운용 'PLUS 200커버드콜액티브', 12월 분배금 주당 52원",
+    "summary": "지급기준일 15일로 바꾼 뒤 첫 분배…상장 후 6개월 연속 비과세 한화자산운용은 'PLUS 200커버드콜액티브' 상장지수펀드(ETF)의 12월 분배금으로 주당 52원을 지급한다고 15일 밝혔다. 분배락 전날인 11일 종가를 기준으로 한 월 분배율은 1",
+    "sentiment": "중립",
+    "impact": "낮음",
+    "relatedTo": "SK하이닉스",
+    "source": "연합뉴스",
+    "at": "2026-12-15T00:49:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/001/0016499236",
+    "origin": "naver"
+   },
+   {
+    "title": "호실적 오라클, AI 우려 재확인…코스피 1%대 하락 출발 [시황]",
+    "summary": "국내증시가 15일 미국발 인공지능(AI) 관련 우려로 하락 출발했다. 한국거래소에 따르면, 이날 오전 9시 32분 코스피지수는 전 거래일 대비 53.95포인트(1.05%) 내린 5077.29를 나타내고 있다. 지수는 전장 대비 전장 대비 26.12포인",
+    "sentiment": "중립",
+    "impact": "낮음",
+    "relatedTo": "SK하이닉스",
+    "source": "데일리안",
+    "at": "2026-12-15T00:49:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/119/0003166452",
+    "origin": "naver"
+   },
+   {
+    "title": "코스피 '5100선' 하회⋯美 긴축·AI 투자 불안 장 초반 1% 하락",
+    "summary": "코스피가 장 초반 1%대 하락하며 5100선을 밑돌고 있다. 미국의 추가 긴축 가능성과 인공지능(AI) 산업의 자금조달 불확실성에 뉴욕증시가 하락하면서 국내 투자심리도 위축됐다. 외국인의 매도세가 이어지는 가운데 반도체 대형주도... ",
+    "sentiment": "부정",
+    "impact": "낮음",
+    "relatedTo": "SK하이닉스",
+    "source": "아이뉴스24",
+    "at": "2026-12-15T00:47:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/031/0001083988",
+    "origin": "naver"
+   },
+   {
+    "title": "코스피, 美 기술주 급락 여파에 5100선 붕괴…장 초반 1.6%↓",
+    "summary": "코스피가 15일 미국 기술주 급락 여파에 하락 출발했다. 인공지능(AI) 투자 불확실성과 외국인 수급 부담이 지속되는 가운데 오라클의 호실적이 국내 증시 하방 압력을 완화할 수 있을지 주목된다. 한국거래소에 따르면 이날 코스피는 전... ",
+    "sentiment": "부정",
+    "impact": "낮음",
+    "relatedTo": "SK하이닉스",
+    "source": "뉴시스",
+    "at": "2026-12-15T00:45:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/003/0014383392",
+    "origin": "naver"
+   },
+   {
+    "title": "코스피 5000선도 간당…SK하닉 자사주 매입 종료 촉각 [마켓시그널]",
+    "summary": "인공지능(AI) 투자와 고금리 장기화를 둘러싼 우려에 미국 기술주가 하락하자 국내 증시도 약세를 보이고 있다. 전문가들은 오라클 호실적에 따른 AI 투자심리 개선과 SK하이닉스의 자사주 매입 종료 등이 변수로 작용할 것으로... ",
+    "sentiment": "긍정",
+    "impact": "낮음",
+    "relatedTo": "SK하이닉스",
+    "source": "서울경제",
+    "at": "2026-12-15T00:44:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/011/0004692865",
+    "origin": "naver"
+   },
+   {
+    "title": "미 증시 여파 코스피 하락 출발...장 초반 약세 흐름",
+    "summary": "어제 1%대 반등에 성공했던 코스피가 오늘은 하락 출발했습니다. 인공지능 투자와 금리 인상 등을 둘러싼 우려가 지속하면서 밤사이 뉴욕증시 3대 지수가 일제히 떨어진 영향으로 보이는데요. 취재기자 연결해 알아보겠습니다. 황혜경 기자! 지금... ",
+    "sentiment": "부정",
+    "impact": "낮음",
+    "relatedTo": "SK하이닉스",
+    "source": "YTN",
+    "at": "2026-12-15T00:43:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/052/0002446879",
+    "origin": "naver"
+   },
+   {
+    "title": "외인 순매도에 코스피 1%대 약세…코스닥도 하락 전환",
+    "summary": "15일 코스피가 장 초반 외국인 매도세에 밀려 5060선까지 후퇴했다. 상승 출발했던 코스닥 지수 역시 하락 전환했다. 오전 9시25분 현재 코스피는 전장 대비 62.94포인트(1.23%) 내린 5068.30을 기록 중이다. 지수는 전장보다 26.12",
+    "sentiment": "부정",
+    "impact": "낮음",
+    "relatedTo": "SK하이닉스",
+    "source": "아시아경제",
+    "at": "2026-12-15T00:43:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/277/0005856404",
+    "origin": "naver"
+   },
+   {
+    "title": "'일하고 싶은 협력사' 만든다…SK하이닉스, 인재 확보 지원",
+    "summary": "SK하이닉스가 인재 확보에 어려움을 겪는 협력사를 돕기 위해 채용 연계 프로그램, 현직자 역량 강화, 임직원 가족 복지 등 전방위적인 지원 체계를 가동하고 있다. 일하고 싶은 환경을 조성해 소부장(소재·부품·장비) 생태계 전반의 경쟁력을... ",
+    "sentiment": "중립",
+    "impact": "중간",
+    "relatedTo": "SK하이닉스",
+    "source": "아시아경제",
+    "at": "2026-12-15T00:42:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/277/0005856400",
+    "origin": "naver"
+   },
+   {
+    "title": "코스피 5100선 붕괴…외국인 매도 속 양자암호·바이오주 강세 [이 시...",
+    "summary": "■ 머니쇼 '이 시각 시황' - 김유민 이 시각 시황입니다. 코스피 야간 선물이 한때 2%까지 상승을 하다가 미국의 전각 무약 흐름을 따라가면서 0.9% 하락으로 마감했죠. 현재 개장 후 지수 상황부터 확인해 보겠습니다. 우선 코스닥이 비교적 잘...",
+    "sentiment": "긍정",
+    "impact": "낮음",
+    "relatedTo": "SK하이닉스",
+    "source": "SBS Biz",
+    "at": "2026-12-15T00:39:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/374/0000549381",
+    "origin": "naver"
+   },
+   {
+    "title": "코스피, 1.1% 하락 출발…5100선 하회",
+    "summary": "코스피가 15일 장 초반 1% 넘게 하락하며 5100선을 밑돌았다. 간밤 뉴욕증시가 반도체주를 중심으로 밀린 가운데 SK하이닉스는 1%대 하락했고, 개장 초 약세였던 삼성전자는 소폭 상승으로 돌아섰다. 한국거래소에 따르면 이날 9시 30분... ",
+    "sentiment": "부정",
+    "impact": "낮음",
+    "relatedTo": "SK하이닉스",
+    "source": "전자신문",
+    "at": "2026-12-15T00:34:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/030/0003496939",
+    "origin": "naver"
+   },
+   {
+    "title": "대통령이 직접 나선 '코스피 세일즈' 싼데 왜 안 오르나? 전문가가 짚...",
+    "summary": "YTN 라디오(FM 94.5) [YTN 해! 봅시다] □ 방송일시 : 2026년 12월 15일 (화) □ 진행 : 김우성 PD □ 출연 : 김태성 아이에셋 본부장 * 아래 텍스트는 실제 방송 내용과 차이가 있을 수 있으니 보다 정확한 내용은 방송으로 ",
+    "sentiment": "중립",
+    "impact": "낮음",
+    "relatedTo": "SK하이닉스",
+    "source": "YTN",
+    "at": "2026-12-15T00:32:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/052/0002446858",
+    "origin": "naver"
+   },
+   {
+    "title": "코스피, 장초반 1%대 하락 5,100선 하회…코스닥 보합(종합)",
+    "summary": "뉴욕증시 1%대·반도체지수 3.1% 하락…오라클 매출, 예상치 상회 코스피 약보합 출발 후 낙폭 커져…삼전 0.8%·하이닉스 2%대↓ 코스피가 15일 장 초반 1% 넘게 하락해 5,100선을 하향 이탈했다. 이날 오전 9시 25분 현재 코스피 지수는 ",
+    "sentiment": "부정",
+    "impact": "낮음",
+    "relatedTo": "SK하이닉스",
+    "source": "연합뉴스",
+    "at": "2026-12-15T00:31:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/001/0016499146",
+    "origin": "naver"
+   },
+   {
+    "title": "“엔비디아 19개월 만에 최저가”…코스피 1.1% 하락, 5100선 반납",
+    "summary": "코스피가 하루 만에 하락세로 돌아서며 5100선을 내줬다. 미국의 인공지능(AI) 투자 불확실성과 추가 금리 인상 우려에 반도체주가 약세를 보인 영향이다. 외국인은 개장 직후 4000억원 넘게 순매도하며 지수를 끌어내렸다. 15일... ",
+    "sentiment": "부정",
+    "impact": "낮음",
+    "relatedTo": "SK하이닉스",
+    "source": "디지털데일리",
+    "at": "2026-12-15T00:29:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/138/0002252083",
+    "origin": "naver"
+   },
+   {
+    "title": "코스피, 美 반도체 급락·외인 매도에 0.51% 하락 출발…삼전·SK하닉 ...",
+    "summary": "코스피가 간밤 뉴욕 증시 하락과 인공지능(AI) 수익성 우려 재부각 여파로 5100선 초반으로 밀리며 약세 출발했다. 15일 한국거래소에 따르면 이날 코스피는 전 거래일보다 26.12포인트(p)(0.51%) 내린 5105.12에 장을 열었다. 반면 코",
+    "sentiment": "부정",
+    "impact": "높음",
+    "relatedTo": "삼성전자",
+    "source": "디지털타임스",
+    "at": "2026-12-15T00:28:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/029/0003064511",
+    "origin": "naver"
+   },
+   {
+    "title": "SK하이닉스 턱밑까지 추격...삼성전자, HBM 반격 본격화? [자막뉴스]",
+    "summary": "동그란 빛이 사람들의 일상을 비추고, 알파벳 i 모양으로 빛이 확산합니다. 삼성전자가 내년 1월 CES 2027 개막에 앞서 진행할 '더 퍼스트 룩' 행사의 홍보 영상입니다. 일상 속 AI 혁신을 보여주겠다는 의미인데, 행사에서는 에이전틱 AI를 결합",
+    "sentiment": "부정",
+    "impact": "중간",
+    "relatedTo": "SK하이닉스",
+    "source": "YTN",
+    "at": "2026-12-15T00:27:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/052/0002446860",
+    "origin": "naver"
+   },
+   {
+    "title": "삼전 0.9%↓…'자사주 매입 종료 임박' 하이닉스 2%대 하락",
+    "summary": "삼성전자와 SK하이닉스 주가가 15일 장 초반 1∼2% 안팎의 낙폭을 보이고 있다. 이날 유가증권시장에서 삼성전자는 오전 9시 14분 현재 전장보다 0.97% 내린 17만3천800원에 거래되고 있다. 같은 시각 SK하이닉스는 전장보다 2.43% 급락한",
+    "sentiment": "중립",
+    "impact": "높음",
+    "relatedTo": "SK하이닉스",
+    "source": "연합뉴스",
+    "at": "2026-12-15T00:23:00.000Z",
+    "url": "https://n.news.naver.com/mnews/article/001/0016499121",
+    "origin": "naver"
+   },
+   {
+    "title": "트럼프 \"中에 반도체 안 팔면 자립만 촉진…수출통제 매우 어려워\"",
+    "summary": "",
+    "sentiment": "부정",
+    "impact": "높음",
+    "relatedTo": "미국정책",
+    "topic": "미국정책",
+    "source": "뉴스1",
+    "at": "2026-12-15T00:48:37.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Oal8tak1WUUVLcUFpcGJCTll4V2M5eGNLUjlnMFdELUUxY0NiV0hVNzRoU016VXEzcGRWVFBkbHdZSkpQS0FIREI5MU92S1pNdVRNMzNyYXY?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "트럼프, 對中 첨단 반도체 수출 통제에 \"매우 어려워\"",
+    "summary": "",
+    "sentiment": "부정",
+    "impact": "높음",
+    "relatedTo": "미국정책",
+    "topic": "미국정책",
+    "source": "연합뉴스",
+    "at": "2026-12-14T22:54:29.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xYkFKN0kyS1NaZGFxbF9Rd0VsSjV5cThXM25UT3ptQzlCZnF4X3l4cjBLR0UxbXRrZ29wclIzVVY3bTljdU50ZzViXzZlLXBxWXhObkctdkdzYUXSAWBBVV95cUxOb0RpRk1ncHJUUklrd0RtQkFfY3libU5vSXhiaVBOUmtBM240eUQyMFk4ZHhpd01TMUhWcVJTUC1jU05BN1ZkeU5qMFgyN054MUNRY3dIY0hGMXJYYTNPN1E?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "[G20 정상회의] 트럼프發 관세 전쟁에 세계경제 긴장 고조…한국도 25% 관세 인상 위험",
+    "summary": "",
+    "sentiment": "부정",
+    "impact": "낮음",
+    "relatedTo": "미국정책",
+    "topic": "관세",
+    "source": "SDG뉴스",
+    "at": "2026-12-14T17:31:56.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5adTFPemJYeHN2UUhjWXFBUGluX3BuQTBNWTI0Vmpocjc4WlluOEczV1phejJYcnNfS1RSNEZjQ2dESWJvajhZNXVHRkdxcm1rczVVM2hqYUd3cWkwV0xBbktNbzNpY2_SAWtBVV95cUxPbzg0eWxDZlZKenFsWDZxUGoyM2RRWFJudWJ3Z0w1UzJ0WG44aU1jZkV0LVc5bkxBcDgtYWZiUUpOV21zNnh5Q1Fzc3ZGT1dEWFc3Y3Y2MHJkMEU0U2stSGZPUDRGOXpOQ1JHYw?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "트럼프 \"中에 반도체 안 팔면 자립만 촉진…수출통제 매우 어려워\"",
+    "summary": "",
+    "sentiment": "부정",
+    "impact": "높음",
+    "relatedTo": "미국정책",
+    "topic": "미국정책",
+    "source": "뉴스1",
+    "at": "2026-12-15T00:48:37.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Oal8tak1WUUVLcUFpcGJCTll4V2M5eGNLUjlnMFdELUUxY0NiV0hVNzRoU016VXEzcGRWVFBkbHdZSkpQS0FIREI5MU92S1pNdVRNMzNyYXY?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "엔비디아 19개월 만에 최저가···美 의회 수출 압박에 반도체주 '와르르'",
+    "summary": "",
+    "sentiment": "부정",
+    "impact": "중간",
+    "relatedTo": "미국정책",
+    "topic": "미국정책",
+    "source": "뉴스웨이",
+    "at": "2026-12-15T00:32:04.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPUTVjZzVaajkwLVd1TGNuT0FvdWpkSUxiS3dGUlhWUlc2di12S2ltX3hRY1lIdjZ0S0Zxa1YxakNCU2t1cG5HWUhGb3ZDcXY4V0VrOUpodHFFRHMyb05WMExiZ0l3S29FOXc?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "中 희토류 수출통제에 가격 폭등…엔비디아(NVDA.O) AI칩 생산 차질 우려",
+    "summary": "",
+    "sentiment": "부정",
+    "impact": "높음",
+    "relatedTo": "미국정책",
+    "topic": "미국정책",
+    "source": "알파경제",
+    "at": "2026-12-14T23:23:51.000Z",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rZTE4YWo0WTdLalUtUmZFSm11amFwWVJONUxJdmZNWVNMc3BXQjNRbS0tazRTYmVVWlN3MmhMN2V5UEJUbWpPZmxuZEJwaEhpV2VhQXlzbWkyV2VxZHdJOXZjeU4wYlk3M2U2Znh3?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "中에 AI칩 팔지 말라”는 美 의회… 트럼프는 “난 자유시장주의자”",
+    "summary": "",
+    "sentiment": "중립",
+    "impact": "낮음",
+    "relatedTo": "미국정책",
+    "topic": "미국정책",
+    "source": "문화일보",
+    "at": "2026-12-14T23:17:38.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCYXpZZGlvcGV5VnNYQVhWMXNBeVNnbDNRTWxGcHFfRWktUWdGeXBNWUZTYnhMV3dTYzdFbVlqaXpHcW1ZUFJpaVY3azNQTEw3?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "트럼프 \"대중 첨단 반도체 수출 통제, 매우 어려워\"",
+    "summary": "",
+    "sentiment": "부정",
+    "impact": "높음",
+    "relatedTo": "미국정책",
+    "topic": "미국정책",
+    "source": "연합뉴스TV",
+    "at": "2026-12-14T23:06:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ucUo5NTNQQTNiWTEzM0RmckI2cDZueVp1NlhGeHAyWXczNEtSNnloVTZtUF9QNGF3ZUQ2Vzd3RG9EQWZOYUVheTFGbTM3cXRsMWhDUUptWHgzMHFGOU9EZjZ1MHZELW8?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "美中 정상회담 앞두고 반도체-희토류 파워 게임 다시 주목",
+    "summary": "",
+    "sentiment": "중립",
+    "impact": "중간",
+    "relatedTo": "미국정책",
+    "topic": "미국정책",
+    "source": "아이뉴스24",
+    "at": "2026-12-14T23:05:18.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MZmtoaEhBWW9MS1gxQVNsZS0xTXZPaDFuNVBLcTFfWVhHcldwODZsQW5hME5DUXBJMFc4QllYRld3emxiU3ZoUndUYw?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "Micron Has Tumbled Since June: Why Rosenblatt Still Sees 157% Upside",
+    "summary": "",
+    "sentiment": "부정",
+    "impact": "낮음",
+    "relatedTo": "중국반도체",
+    "topic": "중국",
+    "source": "TIKR.com",
+    "at": "2026-12-15T00:45:20.000Z",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZzdLOGFmMkU3VEhEd1B4VEsyT0o3ZmllNFJCNHJKS3h0ZG9zeGcwUC1qWU42bkpENUdIazF6UGg3V191NGlidE80UnlOVlo2anljLWFHZDVKeENSMWEwc1E1Qk1TcHAyNlh0aEx3OUFnZC1icGpSUnllTGpGQVA4ZHZXWF9WRGRXa0lPdG5tRlVqbnZLeWc5ZjlIZ3I?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "[초점] SK하이닉스 日 후공정 공장 추진…중국 편중 분산",
+    "summary": "",
+    "sentiment": "중립",
+    "impact": "중간",
+    "relatedTo": "SK하이닉스",
+    "topic": "중국",
+    "source": "자본시장뉴스",
+    "at": "2026-12-15T00:22:34.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wenU4b0dxT0hHc09XWGtBd0VRXzZEWDVwOEs5R1NCUHRCUWpQQmE1YzFmX2JWTnFBaE5ZWmVZSTU3emFfR09MU1hfX2ZJLTllbTZFeGdCT1I3VUpLbXR1M3FZM0Z3d1U2?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "반도체 수출 630억달러…전체 수출 절반 넘었다",
+    "summary": "",
+    "sentiment": "중립",
+    "impact": "중간",
+    "relatedTo": "중국반도체",
+    "topic": "중국",
+    "source": "PRESS9",
+    "at": "2026-12-14T23:41:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yZ3k1d2JJTTBEdERrUVE5QUl5cC1lMmJuWHFJcWRkbnJ0d0pEYllfc2IyR0d5XzlNYWY3dUxWbjBscUMwYk5LbnZxalJGeHYwazV4dWozbnVIRTlWY2thYjMySGhCUQ?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "역대급 실적 앞둔 美 마이크론, ‘메모리 가격 고점론’·‘中 CXMT 거센 추격’ 이중고 직면",
+    "summary": "",
+    "sentiment": "부정",
+    "impact": "높음",
+    "relatedTo": "중국반도체",
+    "topic": "중국",
+    "source": "글로벌이코노믹",
+    "at": "2026-12-14T23:07:18.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY1NUWHc4dTBHUFBTcXJvM2ZHc21uTGpqRENTM1JSWUhIR0tOc2VhbGpNa0dncU1JaHJBcUE2UTNoZk1oWW9ZUGc5em95SFZmQndkelVXY0JYRlpsUzhmTlRQODRCVnZhVU0zbjBLcExOYkxyLThoZ1BJb0FyMFJlZTF3?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "[이슈] SK하이닉스, 말레이시아에 범용메모리 후공정 거점…미·중 밖 첫 투자",
+    "summary": "",
+    "sentiment": "중립",
+    "impact": "중간",
+    "relatedTo": "SK하이닉스",
+    "topic": "중국",
+    "source": "아세안익스프레스",
+    "at": "2026-12-14T22:55:50.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jZ2tlWDVQV0pUOGJOLW5qUGs0STFHeXlOSVA5WXJBdUpyMXJNSmtRajB6TzFyb0l0RFJDNVROc2M2UVRxdFhaYkRELWJtdWIwb0hQRENXT28xYUJjdkQ5MEw4WndqWDFh?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "최태원 '한일 반도체 동맹' 현실로…日에 하이닉스 공장 추진",
+    "summary": "",
+    "sentiment": "중립",
+    "impact": "중간",
+    "relatedTo": "SK하이닉스",
+    "topic": "중국",
+    "source": "한국경제",
+    "at": "2026-12-14T22:47:25.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XN3A4Q095X2t6NVVZQzhhXy1XcTh2UDJYb0ZtT3VoWHZweHByakk5Qko1b05XY2xqNllHOGVDS2JSQ2hub0FZY0d4MmtQMVVXQXY0U0MwTEEtUQ?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "역대급 실적 앞둔 美 마이크론, ‘메모리 가격 고점론’·‘中 CXMT 거센 추격’ 이중고 직면",
+    "summary": "",
+    "sentiment": "부정",
+    "impact": "높음",
+    "relatedTo": "반도체업황",
+    "topic": "중국",
+    "source": "글로벌이코노믹",
+    "at": "2026-12-14T23:07:18.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY1NUWHc4dTBHUFBTcXJvM2ZHc21uTGpqRENTM1JSWUhIR0tOc2VhbGpNa0dncU1JaHJBcUE2UTNoZk1oWW9ZUGc5em95SFZmQndkelVXY0JYRlpsUzhmTlRQODRCVnZhVU0zbjBLcExOYkxyLThoZ1BJb0FyMFJlZTF3?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "마이크론, 엔비디아 제치고 이익 성장 기여도 1위 전망…삼성전자·SK하이닉스는",
+    "summary": "",
+    "sentiment": "중립",
+    "impact": "중간",
+    "relatedTo": "반도체업황",
+    "topic": "업황",
+    "source": "톱스타뉴스",
+    "at": "2026-12-14T22:54:47.000Z",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2bFBvb01iVXAwandWTkVmY1BXTTNiY01xOHIxZkN3VENFT1paRjNPTjh1QlFaWVlmZ1JnRDU3cmZYOFJBby1EeWhPQWhCQndXRWxsbXRKX0pKSmZST00tSlNZenQ3VGdDRFVyRGdJSzJPdw?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "삼성전자 메모리 전망, HBM 호황에도 범용 D램 경고등…재고의 역설",
+    "summary": "",
+    "sentiment": "부정",
+    "impact": "중간",
+    "relatedTo": "삼성전자",
+    "topic": "업황",
+    "source": "톱스타뉴스",
+    "at": "2026-12-14T22:51:42.000Z",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tQkpvTEJjMnI4YXFaWnZ2VDg2QmlINWN3Sjd3b2tLVHhtNFZhV2d6WEZjcGxIYnpxT0xrcUJuQ0lJZ3hqZ2h1MFMxYlhBOFloVWpqSDVzZjZ3bXBGOWtQWlpObEhUdFJHMVZpTWlRQWwwQQ?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "삼성전자, 평택 P4·P5 양대 ‘메가팹’ 가동 속도… 2028년 D램 공급 과잉 변수",
+    "summary": "",
+    "sentiment": "부정",
+    "impact": "중간",
+    "relatedTo": "삼성전자",
+    "topic": "업황",
+    "source": "Chosunbiz",
+    "at": "2026-12-14T21:04:35.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcklyUVdodFIzY3RWM2R3dThKSFYxaGkzNFhENmtLMXVEUEphS3Fwb1h0WFFWX1V4U3RmTXVMdzI2N2NINXVUazBjU2NSeWhzeWNTVXdQcFFNQ0pYd2VtMXlyUzNhcVFCMFctUjU1RWMyaWh3RTNNTW5ZcDVmRTBzT2Rn0gGWAUFVX3lxTE8yaWVFRUlPX1FtaTVNVWFFTEVNbzhLNzYxWEhvbktxZzU2Ri1kQnVMV2U2clBFUkFpR2J5QUg3bzRTaHFOUUhlcnJlOUFWQ0pVWW0zUUVvTUU4UDU5SXhGUnlIN1VKQzV2QUR2TDFhMElXZDlCNzdnUEUxdTEyME9jQUgtVGV5b2VwY2VFVmJHMkwtMzY2QQ?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "[직썰 2026 결산] ‘수출 1조달러’ 새 역사 쓴 K반도체...AI 날개 달고 한국 경제 견인",
+    "summary": "",
+    "sentiment": "중립",
+    "impact": "중간",
+    "relatedTo": "반도체업황",
+    "topic": "업황",
+    "source": "직썰",
+    "at": "2026-12-14T21:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53c3BSOE43Y3NfalZRelhKcFpYZFBaeXBEWjJldDNJSGFNSjhMR00waTdrSzVVVWlUMl9rSGZ1aEtrdEo3d2xTQS1LUEIwSmhTZnpFSkNxdXNVNkhPZlJoSm9LSWhyV2ZZ0gFsQVVfeXFMUDJ5aU1lbjNXNkdWZjJUWkZVRG02REZVbkJVd3NpVnVnTkphZ3AwU1MzUHNrbGNMcVNybDRwNFdha3ZMMV8yT0FLZmFVUnNBQXgwNHIzSjZIZnA3M1h2aFozOWxCMGR0dFNKWnJn?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "HBM4E 양산 3개월 앞당기고 캐파는 1.5배…삼성전자, AI 메모리 날개 달았다 [biz-플러스]",
+    "summary": "",
+    "sentiment": "중립",
+    "impact": "높음",
+    "relatedTo": "삼성전자",
+    "topic": "업황",
+    "source": "서울경제",
+    "at": "2026-12-14T21:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kRVFseXFyX3NfNnJZbmxvbXZVVUJHUHVhazVnTUo0QlhwQTg1Ml9KN3NhVERQUHZYcVpGeFEzczU0Umk0ckhYYU5kTFJrN0F4S0HSAVNBVV95cUxNNXRXYTA1WjI2RXUwdHgxdldTVWI4ZkFfMmRIOFJCdkxkTGYwNmFXZUJDMzNTZFc0UkJkMElRZkY4VFZxcHo5QXNvdTIzTlFVT3BuRQ?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "KODEX 주주환원고배당주, 삼성전자 신규 편입…비중 7.4%",
+    "summary": "",
+    "sentiment": "중립",
+    "impact": "중간",
+    "relatedTo": "삼성전자",
+    "topic": "자사주",
+    "source": "전자신문",
+    "at": "2026-12-15T00:52:42.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTcHpiWjRRd2xiZGtZY2s0dnk2Yl9ocGhMemJaeHZBel9wYy05NlRPb0tYYVY4d0xIZXhodkVOOU0tVldUUGNKUHhTaTJBZw?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "삼성전자 1%·SK하이닉스 2%대 하락…외국인 매도세",
+    "summary": "",
+    "sentiment": "부정",
+    "impact": "중간",
+    "relatedTo": "자사주",
+    "topic": "자사주",
+    "source": "재경일보",
+    "at": "2026-12-15T00:44:39.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xWHhlTUFLdXlmSzkyV0RyOFhlNTRKZXEzb0t6T0t3NlVBT1B1eGVFZXgxN0ZCWlNjOGwxcy1KV2dWZlhIbFNjQ3huSQ?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "삼성자산운용, KODEX 주주환원고배당주에 삼성전자 신규 편입",
+    "summary": "",
+    "sentiment": "중립",
+    "impact": "중간",
+    "relatedTo": "삼성전자",
+    "topic": "자사주",
+    "source": "일간투데이",
+    "at": "2026-12-15T00:27:50.000Z",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52dzhBSC1BWFIzcXI3dnY4RXc1TFcyX2VoZ2RnVlVBelg4MURnTGZLdDFMdEdaVlRCeHBXYlBGLTFqeDhvVEVHSFRIRTJPWjQ5eTZPMk9tMlBrNnAzalhJblZJcWhaeTdZaWRV?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "삼성운용, 주주환원 ETF에 삼성전자 신규 편입",
+    "summary": "",
+    "sentiment": "중립",
+    "impact": "중간",
+    "relatedTo": "삼성전자",
+    "topic": "자사주",
+    "source": "중앙이코노미뉴스",
+    "at": "2026-12-15T00:20:07.000Z",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxeXV1aTFZdzdldEFrUHk0TjlucnJmMmJlQ3Z3OHNLUjBiSFhhclBsMWFDVVFMU3M5Uy1Id0Q3MWJDVnl5aEZJcVVHdmNGVEFGWnhjU0NGc0o5cXo5SGZhel9OM1VnblZrNFpyd1dsVXd1dw?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "SK하이닉스, 18조원 자사주 매입 종료…증시 단기 수급 공백 우려",
+    "summary": "",
+    "sentiment": "중립",
+    "impact": "높음",
+    "relatedTo": "SK하이닉스",
+    "topic": "자사주",
+    "source": "nbn 시사경제",
+    "at": "2026-12-15T00:15:19.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LN2JFRWRqYmFsTld5Vm1rN28walp6NG1XM2I1bnNLbVVYTlJHSC1IY0Y5SlpuWmU5XzI0ZEIyeUlVTXlqR3U2OWpVV2VxaE9xcWVKc256UzR1R2dTQ1hncEQ0Y1VLMXJ4Znc?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "삼성전자, BTS 공연서 '폰 내려놓기' 캠페인 화제",
+    "summary": "",
+    "sentiment": "중립",
+    "impact": "중간",
+    "relatedTo": "삼성전자",
+    "topic": "자사주",
+    "source": "뉴스핌",
+    "at": "2026-12-14T23:38:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kVlR3LUlYT1FyTUlLdUwyTnRhamZtQXlLRHJPLVBBV2FLNXZjWk8xODA3ZzJDT1lUc05FNlpzOEZjWGszSy15SkZmMllqTllTZFNsMExUc3JkNEtI?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "하루 만에 다시 무너진 코스피 5100선…美 기술주 급락·외국인 8거래일째 ‘팔자’",
+    "summary": "",
+    "sentiment": "부정",
+    "impact": "낮음",
+    "relatedTo": "큰손동향",
+    "topic": "수급",
+    "source": "www.ppss.kr",
+    "at": "2026-12-15T00:51:13.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XdkNKSUh4ZTVEUWg3c0M4aHQ2WGQ3ZVBHWW1scWU2ZHREaWpoeEpFaWRmYldHakFGQWRtdnB3QkxPbFdud2FmMmc4RlFJdDhZSWdZMDFDMFRDU1NrV1IxOUx6R2Y?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "코스피, 美 반도체주 급락 여파에 5,040선 후퇴…삼전·하이닉스 동반 ↓",
+    "summary": "",
+    "sentiment": "부정",
+    "impact": "높음",
+    "relatedTo": "큰손동향",
+    "topic": "수급",
+    "source": "뉴스투데이",
+    "at": "2026-12-15T00:51:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLYndQY0hjZHQ4Rk5NZk1ET0JBUXMzcVkwM1VlZVlKTmxmZVBWX3NHSkJZbURmVzNRQldMNEZpcG1hTGV2OEFMbUhJNzlHdUotemt2WDBBYjNJeF9FNmc?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "[개장시황] 美 반도체 급락에…코스피 0.51% 하락 출발",
+    "summary": "",
+    "sentiment": "부정",
+    "impact": "높음",
+    "relatedTo": "큰손동향",
+    "topic": "수급",
+    "source": "자본시장뉴스",
+    "at": "2026-12-15T00:49:08.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QaTRFUExTMHhUcHNsS243eUwwYUpndG1QdUFXRTV4c0hIYWg5R0FoTXVMQjBMdlBHR24wWURxOTUzMVFwdVRwQVVtYXZSaUJxcHc5ZkhmNE5Xa0NTcFNKWmxVcllyZlNK?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "코스피, 외국인 8거래일째 매도에 5,100선 붕괴…반도체주 약세",
+    "summary": "",
+    "sentiment": "부정",
+    "impact": "중간",
+    "relatedTo": "큰손동향",
+    "topic": "수급",
+    "source": "산경투데이",
+    "at": "2026-12-15T00:48:17.000Z",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DQVlqTWxIREdSNFZsWTBSbHZoeTM4akNDckk1LUNpVi13U3p2RDZGTnRTMDk5TXl6bnkyLUxQNVVUMUV1dmo2RWVBR2d3aFBNSHI1ZkJXYXFBTE50cl9lN3JrbWNvY3NPcE03RDNrT0zSAXRBVV95cUxQLThFWjB1T0ppa3BnMkRJaWZKREtFMFRKZ3dvN0s4UnVNLWR1UWFIWDBuaGFabERNU0NUVjhHNjh0YkRYbzFHS0RZSzV5SDNWZF9XRy1TNTZaZlZmeWtIYlBzVHJqN1o4QXJVcERzYnNsRWQ0cw?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "코스피, 외국인 매도에 1%대 하락···반도체주 약세 부담",
+    "summary": "",
+    "sentiment": "부정",
+    "impact": "중간",
+    "relatedTo": "큰손동향",
+    "topic": "수급",
+    "source": "스마트비즈",
+    "at": "2026-12-15T00:42:22.000Z",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LQnQ1OEZ5VEJyMEEtTm1iVVFnYUg5MlF0WS1tdTU1MmNwUFZSQlZCXzlNVTNfZHFkN2c5R3Zzay1Ob0tZbVAzd3NmZ1dPVGUwMWVyTTl5S1BHVHNYdDd5eFNrZFpsejhvcHpVUA?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "코스피 1%대 하락 5100선 붕괴…외국인 8일째 매도",
+    "summary": "",
+    "sentiment": "부정",
+    "impact": "낮음",
+    "relatedTo": "큰손동향",
+    "topic": "수급",
+    "source": "스페셜타임스",
+    "at": "2026-12-15T00:40:42.000Z",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMUEhSNWtpRUpPR1dEUWtMV09QU1JydGQ4akdEcHhsWUlyQ2pJSnFLYXRlc3VYSDhjRk1nSU4xRnN0N1hFa21yZzU5cmEwb1ZvY3JxalRmb1ROUDZZNnJmZTJPTzhvdnBqRzI4U2dQV3Zlc3c?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "S&P500 선물, PPI 앞두고 오라클 호실적 반영하며 상승…美 국채금리↑",
+    "summary": "",
+    "sentiment": "긍정",
+    "impact": "낮음",
+    "relatedTo": "매크로",
+    "topic": "금리환율",
+    "source": "KB Think",
+    "at": "2026-12-15T00:41:47.000Z",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlN3g4bkRmOVFhS3ctcTRpamxjaC00QXIyMWdaT0tRcjRsUjhTLTdhWFhVcjIxTE5NcmE5bjRDdGd2c0QtRm95YVJSanlfMTF6Y0JnWnRpVzlmMC1NSnB3TEQzejAzN3JERzhhWWxCdDdNZw?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "[모닝 리포트] 美 장기국채 매수세 회복…추가 긴축에도 금리 하락 가능성",
+    "summary": "",
+    "sentiment": "부정",
+    "impact": "낮음",
+    "relatedTo": "매크로",
+    "topic": "금리환율",
+    "source": "뉴스핌",
+    "at": "2026-12-14T23:37:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DMjMwejQ4ZUFyV1pDN09mMG1taERsRTNxZ1Y2MURxUVF5VXJPLW0wQU9oX3ozdk1sOC00T2RuSG13X05hNV9ENDhBOVRpQVdNSmhLNmRrLVN3ZUF3?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "美 경제 두 기둥 '소비·AI' , 연준 금리 폭탄에 무너지나...경기침체 경보",
+    "summary": "",
+    "sentiment": "중립",
+    "impact": "낮음",
+    "relatedTo": "매크로",
+    "topic": "금리환율",
+    "source": "코인리더스",
+    "at": "2026-12-14T23:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Ca2lndEtJdFI5SnNtbGo3Nm1SOVVvYUtDaWRiSDlVYW9tLWdOTTk4YXRnLVg4T3FDODl3eDFXQWx2WkdlQXVzSFRn?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "[채권/외환] 美 국채 수익률 하락·달러 21개월래 최고치 부근…안전자산 선호",
+    "summary": "",
+    "sentiment": "중립",
+    "impact": "낮음",
+    "relatedTo": "매크로",
+    "topic": "금리환율",
+    "source": "뉴스핌",
+    "at": "2026-12-14T22:43:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UeExUQVd5aTlLSlRpRVpyRG9EZTFuNW8zWE0yWFd6a2NxLV9JRDhMaGlVSEpQejZFa3FNeWNHWlJfaTMyNHFzckFtMUVZbU81OGxsRG5WMjI2cVR2?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "[뉴욕 금·채권·달러] 미 국채금리 하락·달러 고점 유지…금값 1.8% 하락",
+    "summary": "",
+    "sentiment": "부정",
+    "impact": "낮음",
+    "relatedTo": "매크로",
+    "topic": "금리환율",
+    "source": "블록미디어",
+    "at": "2026-12-14T21:50:30.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yVmh4bWZ4aHZadEY5RjFmbXVTcTdfTmtJYlAwNmg5RkRfQVNMb1NrdkNOZi1WWlV3MUhadkNfTS1KRkh1NVByWlA5RllGNlhwOGpqWFRYV20?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "美 국채 장단기 금리차 더 축소…도이체방크 베팅 청산",
+    "summary": "",
+    "sentiment": "중립",
+    "impact": "낮음",
+    "relatedTo": "매크로",
+    "topic": "금리환율",
+    "source": "글로벌이코노믹",
+    "at": "2026-12-14T16:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU1BPVzNfckY4eXNVOXJxWVBRaVg3dEFIbjVLcDduajBYVFktbV8xY1k3eFNKTTFEN1MycFdldUN5M1VPV2FrbGgyWUNlSTdubmJRdldoeTNWcGRtWG9rSlpWVG5BanVieW1pOTVPTER6N1l1ZXl0MnpyTmtldkxONlV3?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "U.S. trade chief faults Biden over Korean chip capacity in China",
+    "summary": "",
+    "sentiment": "중립",
+    "impact": "중간",
+    "relatedTo": "미국정책",
+    "topic": "미국정책",
+    "source": "외신 · Korea JoongAng Daily",
+    "at": "2026-12-14T07:45:37.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVnlJVy1VanBjWURVNmFQOU1FbDlZeGVEeVBhWEY4YXB3Qmx5Y3gxQ3dLQzk5RTVXOThEOWo4X2p0bGlOUVduVjBseGlDSmVCVFJQLXJheWsxNXYwZDBUODJVd3FCYjdqS2MzeGMzd1F4X3ZfeDQ1SUd2RmZ5c0psQ2xuX2YwMy1pa2JscGJERVRmeWRhVmV1VDgzX2NzTDJVX1pMb2NGSG9CN1JfTDZXYWRR?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "US defies China threats over chip sale restrictions",
+    "summary": "",
+    "sentiment": "부정",
+    "impact": "중간",
+    "relatedTo": "미국정책",
+    "topic": "미국정책",
+    "source": "외신 · KLSE Screener",
+    "at": "2026-12-15T00:14:32.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMzR5a0Q0RkRzTjNOT3oyazMzdXRTc0dnLXlQZjRMbjFoMU5YdGJ0LTBmeUtWdE5JU2ZlWWFyTWxfeGN2VTZzVXJqc3ljZzhYQmxONEEtZENJbWxfc3NvWlE5bGRad1R5VC1SQlNkUkRiRHItVlJweTZKQ2JJajhtLWxuT2NMdDVXT2NuYW9kT2FvTEk1T3VfMnFyYmtUMnViNEdz?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "US defies China threats over chip sale restrictions",
+    "summary": "",
+    "sentiment": "부정",
+    "impact": "중간",
+    "relatedTo": "미국정책",
+    "topic": "미국정책",
+    "source": "외신 · The Star",
+    "at": "2026-12-15T00:09:19.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT2FWdjM0NUFzZDJkTXpoYnpwSXpSYnJYMVlMNzJYeDBZZzZZVnRPcFl5OTY0cHhhbkEzMjk0Q3RCdmplcDB1ajA2ZHMyZklBazJZOU9mS1kzc3Nnc0VBRm1pU0xwdDV4MUdhbE9KODFYRHBHUEREUm55eHJtY1h0OEZ4VjFKeDFjcXJMNXhidmtEQmhUTThrZmtGMVd2QjNWd0EwOXBaUFdQNDZmcTQ0SmV3?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "Senators demand Lutnick revoke Nvidia licenses and investigate smuggling",
+    "summary": "",
+    "sentiment": "중립",
+    "impact": "낮음",
+    "relatedTo": "미국정책",
+    "topic": "미국정책",
+    "source": "외신 · The Washington Post",
+    "at": "2026-12-14T23:32:28.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYmhHWXB2T0RPc0NvWFczTE1vR1BfZGdXTkFDNUJCQzFOeWota29mUkY3bHZJaFlUcXpqQW1BSzdueEJQd1FKendiWkRTZGFVdzkwR04tRkVhTmcwTEdia1F2WVk4RmRadC0wR1g3RFJxelNsWXZHM0dLNVMtSDlhQUFmeElmN2xTS3hOa2hjSjAzTk9TMUZ2SkswTTQ1cnBpMDNiSHl6Qm40dE5oMWd6cFAyWURWQ19VaUJR?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "U.S. senator seeks records on AI chip export licenses for China",
+    "summary": "",
+    "sentiment": "긍정",
+    "impact": "중간",
+    "relatedTo": "미국정책",
+    "topic": "미국정책",
+    "source": "외신 · Traders Union",
+    "at": "2026-12-14T22:19:59.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdHh2SXc1cW4zMTc0UHNaSjJybmFJeTcwYkY1STBhWW50TFNHSUN0V0NYZ0hDRU5YVTNtSHNzRkdsYnR4UFpianIxeG1YVFdjY3lOZHBGR3FCU2Q5VlNRb0lzdEhxRDRKc2U5Ql85RDBFa1JZS0M0LU42S1FmaGpnSi1CSEx1N2w1U3RFcw?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "U.S. senators press for tighter AI chip export controls",
+    "summary": "",
+    "sentiment": "중립",
+    "impact": "높음",
+    "relatedTo": "미국정책",
+    "topic": "미국정책",
+    "source": "외신 · Traders Union",
+    "at": "2026-12-14T22:18:49.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUGMySGhvUGxDb3RSR0ltUnlZZ0RYa1FLcUJFQko3MHlBbHF3X1J6cnB4VGxEemVkVkVoS2xNWWthWDFUeHpZTy16ZE51X1NwSWhzWkt2NExULVdlSWlmd3VfUTg1b0FPRDdTNU42SUY2UmpQeXZJOHIzSEpTZDdnQUlhOEJnREtsZkdqUjRvMzc3WVVWbElfdw?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "Nvidia hits 19-month low amid U.S. political pressure over export controls",
+    "summary": "",
+    "sentiment": "중립",
+    "impact": "높음",
+    "relatedTo": "미국정책",
+    "topic": "미국정책",
+    "source": "외신 · 재경일보",
+    "at": "2026-12-14T22:15:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnSWtreVN4dC1uajRiLXlhWXdOZ2F0M0lDdjh3WmZLT3Y5dGxXQ2JlSjRiU051d1pXS0dWMm1SaURoSFA4Y3hWQWZNMUd2UlZKY0U0NjhhVW5HeUswclZ6NkhR?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "Weekly Recap: Samsung agrees to buy Modexus and plans $40 billion Texas investment",
+    "summary": "",
+    "sentiment": "중립",
+    "impact": "중간",
+    "relatedTo": "삼성전자",
+    "topic": "업황",
+    "source": "외신 · TradingView",
+    "at": "2026-12-14T22:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNX0dOaFp2UEh6SUlqV3NDR05OQnRrWVNaVjItYjJlOGF1VjZzaG1lLUVmNXc0d05LaE9SY2JpTl83N0otNEhiWW1ZX0ZoTEpQYk9yNEFTT3pKa09Eblp6eDZMTzdSLWZBTGpYWEJUQnYwMHltRGFtMnpJM3V5Z3JrTEY5akxzNF9TVHMyTURwRThTeWp1SzNyWjRLWjZwZ1d4Y2VuRlktZUQwOWFveXJzWXJ1SFVTOWFDWWJDVTB3QXZoVndKTGpXYjRoLTMyX011aDgwX05kbXBuZw?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "Samsung Electronics to Boost Next-Year DRAM Capex to $53.5 Billion; Pyeongtaek P4, P5 'Mega-Fabs' Accelerate",
+    "summary": "",
+    "sentiment": "중립",
+    "impact": "중간",
+    "relatedTo": "삼성전자",
+    "topic": "업황",
+    "source": "외신 · BigGo Finance",
+    "at": "2026-12-14T21:35:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1SXhqMGRQWldZS0RkYzRiTmRwbVdJUVY4SDJuRV9yZUs0QktxNmJ1ZGR1T0RIQjE4blFIbHdCbWV4WGJVSm16cEZFMDlZWWJEeE9wN2d5aGFqTnJNMjRYdmx6UjBCMldwQVJYYVEtVFRJVExnMVE?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "Samsung accelerates DRAM expansion as 2028 price downturn concerns grow",
+    "summary": "",
+    "sentiment": "중립",
+    "impact": "중간",
+    "relatedTo": "삼성전자",
+    "topic": "업황",
+    "source": "외신 · Chosunbiz",
+    "at": "2026-12-14T21:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jUzVBRUpjdGZhWTZ3dVMyTTA2aUJMN09VekR0eFVqODFtdVRfSVlxQTFFb1FWUmFpU0diSXMxVHh0d19zNThkUzRpaWNUaG1JbXJQZF91QnlEbGd0bTNtSDEzNEIzM0lzQUl1cmM3R3hjVEFXMl9qeG930gGOAUFVX3lxTE5IYjlEd21rM09fMHFZOG1HSlZiZlVrMmNpa19PNGFGMkkyaGRkbHVxbU9COHlrSmVWb3AxcGVsVHBJV2hXN3BFMDBfdW9YNTY3OTltZ2x2VEpnX05LZmNXTzM1XzR4VlFVSW9FbzBCY0NudlZZS1hrNUhiNlljWFJBMEFVNU1GLTRNWFF5eVE?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "“More Than Half of Everything” Korea Exported Was Memory Chips, per Morgan Stanley. SK Hynix Now Carries a Country",
+    "summary": "",
+    "sentiment": "중립",
+    "impact": "중간",
+    "relatedTo": "SK하이닉스",
+    "topic": "업황",
+    "source": "외신 · TIKR.com",
+    "at": "2026-12-14T19:41:15.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQc282VFpXd2xjbTFuQUVzM2NtTXNlbjJqYzctTmN1eG9IUEVSekRhSGlsaTdhbjNwTnVXYXlhN05rQ00zaER6dkE3eFh4cDRhTzJ4N1RPN29OV25OSkVDeHUwNXk1NWozVTYzQUU0dHU5aTlhX29JTDBHQWV1amJ0aUpadkZqMnc5Mm9TZ1RVQTk4eUVzZlI3Uk5zMlV2alVyeTltSGEwN3RPNHlOQVc1ZlZlZjNxZk0yUVhUaFV2TG12bUtFQmZIVGtUOE1oUmVyTDdYNjRQbU9Ea0d5OW94RHYyYw?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "HBM Could Take About 30% of “Global DRAM Wafer Capacity” in 2027, per Channel Checks. Bernstein’s DRAM Worry Shrinks",
+    "summary": "",
+    "sentiment": "중립",
+    "impact": "중간",
+    "relatedTo": "반도체업황",
+    "topic": "업황",
+    "source": "외신 · TIKR.com",
+    "at": "2026-12-14T18:22:30.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNzQ1NVFXbDhySTA0UHV0Z3dEcjFpOEl5RVJrUTIyRG5BOUluTzBTeGdieDFqZGNkY2dFcm9HVU9fU1FEYlZYTDlRX24yWEl2YkowbGZjUGtDYWt2RHVTQjhIekxLbjhQTTd3TWVoS0M1NXl4aWJ4THhpOG9QeDVQaGlCUlNSRVJBUm9fR3NfSHA4Y0Z3MHJfYjNJTEh5YVBvM3BCOFJUN2JKMGRhdW5iVjA5cmVVdUZuMWppamJFc2xyNHFmdlg2TEV3RDhRU2FOZWotZk1BQnMzSXBwSnoza2pNUQ?oc=5",
+    "origin": "google"
+   },
+   {
+    "title": "Memory Price Surge Forces Smartphone Downgrades: 24GB Chips May Be Discontinued as Makers Shift to \"Good Enough\" Logic",
+    "summary": "",
+    "sentiment": "중립",
+    "impact": "중간",
+    "relatedTo": "반도체업황",
+    "topic": "업황",
+    "source": "외신 · BigGo Finance",
+    "at": "2026-12-14T17:25:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00aEJXNGJ4T1dKcktwRWlWeEprRkNYdEN4ejVva1ozdXpRVF9SUFNoM0lpc1dVcEVzS3UxVjBmMUpnZkZRZlZKVHRIMk0wcjdnemVlSG1IbWU2eW9RajhtdWtEMEM2U2V3clZja1hHU1ctbzhfOHc?oc=5",
+    "origin": "google"
+   }
+  ]
+ }
+]
