@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-20T15:58:19.194Z",
+ "generatedAt": "2026-12-27T17:17:11.538Z",
  "universe": "국내 반도체 5종목 (비반도체는 히스토리 축적 후 별도 검증 필요)",
- "sample": 3670,
+ "sample": 3678,
  "baseRatePct": 46.7,
  "models": {
   "기저율(정보 없음)": {
@@ -10,7 +10,7 @@
    "accuracyPct": 50.3
   },
   "국면 조건부 기저율": {
-   "brier": 0.2507,
+   "brier": 0.2508,
    "auc": 0.521,
    "accuracyPct": 51.1
   },
@@ -25,13 +25,13 @@
  "calibration": [
   {
    "range": "0~45%",
-   "n": 712,
+   "n": 715,
    "predictedPct": 43.7,
-   "actualPct": 52.5
+   "actualPct": 52.4
   },
   {
    "range": "45~50%",
-   "n": 2295,
+   "n": 2300,
    "predictedPct": 47.4,
    "actualPct": 48.5
   },
@@ -88,21 +88,21 @@
    "regime": "고변동/붕괴/단기급락",
    "n": 165,
    "upRatePct": 58.8,
-   "z": 2.61,
+   "z": 2.6,
    "significant": false
   },
   {
    "regime": "저변동/조정/횡보",
    "n": 268,
    "upRatePct": 41,
-   "z": -2.58,
+   "z": -2.59,
    "significant": false
   },
   {
    "regime": "보통/붕괴/횡보",
-   "n": 230,
-   "upRatePct": 43.5,
-   "z": -1.63,
+   "n": 235,
+   "upRatePct": 43.8,
+   "z": -1.54,
    "significant": false
   },
   {
@@ -116,7 +116,14 @@
    "regime": "보통/조정/단기급등",
    "n": 226,
    "upRatePct": 53.5,
-   "z": 1.43,
+   "z": 1.42,
+   "significant": false
+  },
+  {
+   "regime": "보통/고점권/횡보",
+   "n": 488,
+   "upRatePct": 46.3,
+   "z": -1.11,
    "significant": false
   },
   {
@@ -127,31 +134,24 @@
    "significant": false
   },
   {
-   "regime": "보통/고점권/횡보",
-   "n": 488,
-   "upRatePct": 46.3,
-   "z": -1.1,
-   "significant": false
-  },
-  {
    "regime": "보통/조정/횡보",
    "n": 412,
    "upRatePct": 51.2,
-   "z": 0.98,
-   "significant": false
-  },
-  {
-   "regime": "고변동/조정/횡보",
-   "n": 170,
-   "upRatePct": 52.4,
-   "z": 0.93,
+   "z": 0.97,
    "significant": false
   },
   {
    "regime": "보통/고점권/단기급등",
    "n": 632,
    "upRatePct": 47,
-   "z": -0.91,
+   "z": -0.92,
+   "significant": false
+  },
+  {
+   "regime": "고변동/조정/횡보",
+   "n": 170,
+   "upRatePct": 52.4,
+   "z": 0.92,
    "significant": false
   },
   {
@@ -172,28 +172,21 @@
    "regime": "보통/고점권/단기급락",
    "n": 86,
    "upRatePct": 45.3,
-   "z": -0.64,
+   "z": -0.65,
+   "significant": false
+  },
+  {
+   "regime": "보통/붕괴/단기급등",
+   "n": 107,
+   "upRatePct": 45.8,
+   "z": -0.63,
    "significant": false
   },
   {
    "regime": "보통/조정/단기급락",
    "n": 397,
    "upRatePct": 50.1,
-   "z": 0.53,
-   "significant": false
-  },
-  {
-   "regime": "보통/붕괴/단기급등",
-   "n": 106,
-   "upRatePct": 46.2,
-   "z": -0.53,
-   "significant": false
-  },
-  {
-   "regime": "저변동/붕괴/횡보",
-   "n": 168,
-   "upRatePct": 47.6,
-   "z": -0.31,
+   "z": 0.52,
    "significant": false
   },
   {
@@ -214,14 +207,21 @@
    "regime": "고변동/조정/단기급락",
    "n": 124,
    "upRatePct": 47.6,
-   "z": -0.27,
+   "z": -0.28,
    "significant": false
   },
   {
    "regime": "보통/붕괴/단기급락",
    "n": 256,
    "upRatePct": 48,
-   "z": -0.24,
+   "z": -0.25,
+   "significant": false
+  },
+  {
+   "regime": "저변동/붕괴/횡보",
+   "n": 170,
+   "upRatePct": 48.2,
+   "z": -0.15,
    "significant": false
   },
   {
